@@ -9,8 +9,8 @@ sources:
             - 1.0.0
     openapi:
         sourceNamespace: openapi
-        sourceRevisionDigest: sha256:b606d92a0aabfecd7a1b923609978dbcf373a606ddfbb1e0b805aceabea7d14c
-        sourceBlobDigest: sha256:1ffb34e906af60877ceefbf4b349d77561eb58ebfb307792e284d0cfd662f67a
+        sourceRevisionDigest: sha256:04a96ec6984606bb3f3ea4d115952557818b905e636c94cec38d7dff5e9842b2
+        sourceBlobDigest: sha256:8c859ed7a69cb4e11c83a5e24b363db170de8ef6a52481673d2762967542b9ce
         tags:
             - latest
             - 1.0.0
@@ -18,10 +18,10 @@ targets:
     go:
         source: openapi
         sourceNamespace: openapi
-        sourceRevisionDigest: sha256:b606d92a0aabfecd7a1b923609978dbcf373a606ddfbb1e0b805aceabea7d14c
-        sourceBlobDigest: sha256:1ffb34e906af60877ceefbf4b349d77561eb58ebfb307792e284d0cfd662f67a
+        sourceRevisionDigest: sha256:04a96ec6984606bb3f3ea4d115952557818b905e636c94cec38d7dff5e9842b2
+        sourceBlobDigest: sha256:8c859ed7a69cb4e11c83a5e24b363db170de8ef6a52481673d2762967542b9ce
         codeSamplesNamespace: openapi-go-code-samples
-        codeSamplesRevisionDigest: sha256:d782a534866625a5be72031ce48446686a06a06c5f29243ed4d29e69900367b1
+        codeSamplesRevisionDigest: sha256:177b5e426f71c9b35b31091e894f0240655edaa6c324bbe146634c6d36191cf9
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
