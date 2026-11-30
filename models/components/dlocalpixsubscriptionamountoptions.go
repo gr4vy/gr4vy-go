@@ -2,7 +2,7 @@
 
 package components
 
-// DlocalPIXSubscriptionAmountOptionsType - Indicates the amount type unit for the subscription. Allowed values are: `FIXED`, `VARIABLE`.
+// DlocalPIXSubscriptionAmountOptionsType - Indicates the amount type for the subscription. Allowed values are: `FIXED`, `VARIABLE`.
 type DlocalPIXSubscriptionAmountOptionsType string
 
 const (
@@ -34,9 +34,9 @@ func (e *DlocalPIXSubscriptionAmountOptionsType) IsExact() bool {
 }
 
 type DlocalPIXSubscriptionAmountOptions struct {
-	// Indicates the amount type unit for the subscription. Allowed values are: `FIXED`, `VARIABLE`.
+	// Indicates the amount type for the subscription. Allowed values are: `FIXED`, `VARIABLE`.
 	Type DlocalPIXSubscriptionAmountOptionsType `json:"type"`
-	// Fixed subscription amount in local currency. Required only for fixed amount subscriptions depending on the payment method.
+	// Fixed subscription amount in local currency. Required only for fixed amount subscriptions.
 	Value *string `json:"value,omitempty"`
 	// Minimum payer enrollment limit, not minimum recurring charge amount.
 	MinValue *string `json:"min_value"`

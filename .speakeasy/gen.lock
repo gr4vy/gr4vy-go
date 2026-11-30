@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: 287b5a97-80f3-4c24-a960-9e86d8d5e3db
 management:
-  docChecksum: 48a5433092cb6c56cb69b72612d638e2
+  docChecksum: 10e7f311142cd60c823b30824b125970
   docVersion: 1.0.0
   speakeasyVersion: 1.813.1
   generationVersion: 2.969.4
-  releaseVersion: 1.14.28
-  configChecksum: 9059789c1908037794445ef287b95086
+  releaseVersion: 1.14.29
+  configChecksum: b811fa24ac737600f5d66bf6cf6473c5
   repoURL: https://github.com/gr4vy/gr4vy-go.git
   installationURL: https://github.com/gr4vy/gr4vy-go
 persistentEdits:
-  generation_id: 51780953-9bf4-4a3b-928c-85f27dfed415
-  pristine_commit_hash: 246fadbfec0839d2fd3ec9f996d56c85ac965416
-  pristine_tree_hash: 27ceee9430b657f92ec6c51a1aa0032bc3d9c7f6
+  generation_id: e37a8a45-2412-44a7-ba6d-db0c68e6a190
+  pristine_commit_hash: d2de2f4f5281117a5cbe57c08a1f519e5dda9cb2
+  pristine_tree_hash: b0399ca2bad501255911292d517e87b16bde0766
 features:
   go:
     additionalDependencies: 0.1.0
@@ -603,28 +603,40 @@ trackedFiles:
     pristine_git_object: bc75fb1bc1ce4f1574305569bfc25645f5de20d8
   docs/models/components/dlocalpixsubscriptionamountoptions.md:
     id: db1117307b81
-    last_write_checksum: sha1:40b685292b2f1fbec0236d6602ce230ea99d7d36
-    pristine_git_object: 20640fd3e8861d1179ef81c24aea53e225b0de63
+    last_write_checksum: sha1:1a25a3ca65629118329980691981634fe6662046
+    pristine_git_object: 8613d84cdd4e58c6fd59e986c8cdeac4f6fdb4b1
   docs/models/components/dlocalpixsubscriptionamountoptionstype.md:
     id: d4bd91ea8a3b
-    last_write_checksum: sha1:922a88fef377d255d63935d4f0c93717cf48ec36
-    pristine_git_object: bb7ffb2cfcddd2113cc6c8f230640b60debce68c
+    last_write_checksum: sha1:a240f1e0df4245bfb486fe0ecc9e17ff2e2eff88
+    pristine_git_object: ecab259c932530f16d9363beb5d371b661b6245b
   docs/models/components/dlocalpixsubscriptionoptions.md:
     id: e509acedce88
-    last_write_checksum: sha1:d1c15b7e8993afcf42d9b4e9c4bb97b6e7bbf9a9
-    pristine_git_object: 5dd1132f2cc266c4f1799c4ab38c0d162051b2d6
+    last_write_checksum: sha1:e3482c56873f1f5e9e2007a3579716251dda0f73
+    pristine_git_object: de71487588e0ba815e8e88e5616fd53a80c479b6
+  docs/models/components/dlocalpixsubscriptionoptionsfrequency.md:
+    id: e70b8c4ef66b
+    last_write_checksum: sha1:82ace3072c078500990f65f93d302cb55c1c1d7e
+    pristine_git_object: 057f1fc0d739ecd0fb7c2cec5ad7ac9614fbbcb5
   docs/models/components/dlocalupioptions.md:
     id: d86768a6ef70
-    last_write_checksum: sha1:4f03c7fa9af09006c80e74137bf7af19842b54e5
-    pristine_git_object: 79e7fbb26591aae65362b01e55812b55f2e8df11
-  docs/models/components/dlocalupirecurringinfooptions.md:
-    id: f5c84643e010
-    last_write_checksum: sha1:e8b702dd675d309ef4405ac40be0e8ad99f1d963
-    pristine_git_object: 454df92aee7bda6a411aca7ac1d3bf113324c64e
-  docs/models/components/dlocalupiwalletoptions.md:
-    id: b1fcb6e30a53
-    last_write_checksum: sha1:b6213e4cb248434388ab97f9cf7ba694ea0dbbd6
-    pristine_git_object: f59e3e7a1856f5a62bcefc1b7efd5709fe32da7b
+    last_write_checksum: sha1:082946c7eb1940f1ea9a1b32f73118a51182ce8a
+    pristine_git_object: 0c309a50f7dfaf2ec1eeef037e478c4ea2e45044
+  docs/models/components/dlocalupisubscriptionamountoptions.md:
+    id: 4029d4d71b33
+    last_write_checksum: sha1:850927adaaed1cf7cae2feeda14891bb23b8b499
+    pristine_git_object: 0b0b310f92febe90cd4f5368ac96759de2f0c62e
+  docs/models/components/dlocalupisubscriptionamountoptionstype.md:
+    id: c48e4721815f
+    last_write_checksum: sha1:618725482ff11ebea8d32e3ae789db4d36504dc4
+    pristine_git_object: 457d588f0b9c1d491c59aed13bb472ee0ed7cb4d
+  docs/models/components/dlocalupisubscriptionoptions.md:
+    id: 88c691b2daa1
+    last_write_checksum: sha1:2e361c96e707b23707edc7a700c2192e3075e9d2
+    pristine_git_object: 83ae7130159f35b8d914331e79065fe77d9389e9
+  docs/models/components/dlocalupisubscriptionoptionsfrequency.md:
+    id: bc64fa7ac5a7
+    last_write_checksum: sha1:f7f39b9809048232706f470cf02ae013e98f9ad6
+    pristine_git_object: b6c52c4f8bdbca65d8e2b96a8a0aa38f02d0c896
   docs/models/components/dlocalwalletoptions.md:
     id: d91de69049e7
     last_write_checksum: sha1:e68c55db17bf209987caf1ab0ed4b504ccc46e79
@@ -717,10 +729,6 @@ trackedFiles:
     id: 4cd1b9a3963c
     last_write_checksum: sha1:3b0cf9eabe71de64dcfa27779be666ee36c8cfcf
     pristine_git_object: b5d750edf700ff0fab1c4c77e2e381ae86f6b266
-  docs/models/components/frequency.md:
-    id: 924b589b931a
-    last_write_checksum: sha1:49ce90328ece0145e98ad3200165c4658aa3631b
-    pristine_git_object: 96b8dde22b536eff5b9ba4298322b2f38b13cb4d
   docs/models/components/giftcard.md:
     id: bcbf8debffcf
     last_write_checksum: sha1:d2055b46c401d170549ef122d0c4694498b3d7dc
@@ -1585,10 +1593,6 @@ trackedFiles:
     id: 1330f6ed05be
     last_write_checksum: sha1:7535d15712aad1687a1f714e7684d841640bdfa4
     pristine_git_object: 40dbdc3beaecabfb43ac07517f03a741eae98533
-  docs/models/components/subscriptionfrequencyunit.md:
-    id: 7948c1d4c3da
-    last_write_checksum: sha1:d657c2f56f4afa21147cc2c4d7aaeb8142a6d6eb
-    pristine_git_object: cda17b9bf59747b35b5f0b5c6dd8503e0b47aed5
   docs/models/components/taxid.md:
     id: 011086c23571
     last_write_checksum: sha1:add2da3f6484533ef50b3fc20b42485b4b01ecd8
@@ -3055,8 +3059,8 @@ trackedFiles:
     pristine_git_object: 2a1d27df6c505895fea99dcdf32bff555c3e60bf
   gr4vy.go:
     id: 8c61535dff53
-    last_write_checksum: sha1:830c0e2b4b95106935469bd4d0eee0febdff7eab
-    pristine_git_object: ffb56f6af02dd268b519a944e5637c84018788f9
+    last_write_checksum: sha1:64bcc6857ec15b74b9c25376bc9f2800c4189aec
+    pristine_git_object: a3bd33e42745008e09ce63d8a59650fbd91a0719
   internal/config/sdkconfiguration.go:
     id: 33b8bfac5265
     last_write_checksum: sha1:49a61622a2ffe8cb3c0d6caa45441a496d9eb3fc
@@ -3579,24 +3583,24 @@ trackedFiles:
     pristine_git_object: 5af960c72291e21d994e8c2b407b80a465142427
   models/components/dlocalpixsubscriptionamountoptions.go:
     id: d05f3e95d753
-    last_write_checksum: sha1:6a09afd8cc3b600e3aa5f06350fb6b79d8d4550e
-    pristine_git_object: cd4feb94707159c1d03c949b85aeb92c932dd4b9
+    last_write_checksum: sha1:fa9fa987102cf9b39e7d15a4e053e153ed11f665
+    pristine_git_object: d44fc16904e2870eacdc924148c7be3e0f7beb70
   models/components/dlocalpixsubscriptionoptions.go:
     id: 3f9f24268b8b
-    last_write_checksum: sha1:641cd1f9852775df3042a2ddf5ab745dfd495750
-    pristine_git_object: f18cc8267f139b0e30b131b72b58d3fed747b2ea
+    last_write_checksum: sha1:a5ed21a4b9dfa036869bfad34337da0af6501a8e
+    pristine_git_object: 3bbbe14a3dea7b81d6d4a4e1f95ebbf87baafb6d
   models/components/dlocalupioptions.go:
     id: 95d603ff352c
-    last_write_checksum: sha1:0300eae94268fd47833b62814287c0a4e40745ed
-    pristine_git_object: 03e5d213bb75eb9a9c10bb5b312af25da19d2357
-  models/components/dlocalupirecurringinfooptions.go:
-    id: 1ce84528b866
-    last_write_checksum: sha1:2e688a8cdd76a154b6bf0cf1d18529c5d68133c2
-    pristine_git_object: 5f03d45c7e2d0309d30af9f810e10076cc0e7f7a
-  models/components/dlocalupiwalletoptions.go:
-    id: 86999a768a3c
-    last_write_checksum: sha1:5c2929723814a6f4fbda421769a2ee2dd340fd42
-    pristine_git_object: caff89cee38cdb166f92dc14377e488268532e99
+    last_write_checksum: sha1:3cfc6b8fb9d9910a512aa32ee2f1302ae23f50da
+    pristine_git_object: 65e51ecb316c5d78753c41f2c307a0e6ddeee25a
+  models/components/dlocalupisubscriptionamountoptions.go:
+    id: 94d4a283ad0e
+    last_write_checksum: sha1:527e29e723d9e1050956c592173ef1538ed968fa
+    pristine_git_object: 1265a070767a4a2de5378ec6e244b2a6565da847
+  models/components/dlocalupisubscriptionoptions.go:
+    id: 12a10c9c99d2
+    last_write_checksum: sha1:23276afe0c4f7ced57c45ecac48ac90c708f29bb
+    pristine_git_object: bb13f5d500ca3bcb0519872319090dd83bf0184e
   models/components/dlocalwalletoptions.go:
     id: 7d17e2669c97
     last_write_checksum: sha1:313237ec4e5ea9cf5e4fc94e9fb79108c759778e
@@ -9491,7 +9495,7 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Go SDK Changes:\n* `Gr4vy.Transactions.Create()`: \n  *  `request.TransactionCreate.ThreeDSecureData.union(ThreeDSecureDataV2)` **Changed**\n"
+releaseNotes: "## Go SDK Changes:\n* `Gr4vy.Transactions.Create()`: \n  *  `request.TransactionCreate.ConnectionOptions.DlocalUpi` **Changed** (Breaking ⚠️)\n* `Gr4vy.Transactions.Update()`: \n  *  `request.TransactionUpdate.ConnectionOptions.DlocalUpi` **Changed** (Breaking ⚠️)\n* `Gr4vy.PaymentLinks.Create()`: \n  *  `request.PaymentLinkCreate.ConnectionOptions.DlocalUpi` **Changed** (Breaking ⚠️)\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json

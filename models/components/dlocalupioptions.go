@@ -3,13 +3,13 @@
 package components
 
 type DlocalUPIOptions struct {
-	// Passes `wallet` data to the dLocal API for those connectors that need it.
-	Wallet *DlocalUPIWalletOptions `json:"wallet,omitempty"`
+	// Passes `subscription` data to the dLocal API when enrolling a UPI recurring mandate. Required to tokenize a recurring payment.
+	Subscription *DlocalUPISubscriptionOptions `json:"subscription,omitempty"`
 }
 
-func (d *DlocalUPIOptions) GetWallet() *DlocalUPIWalletOptions {
+func (d *DlocalUPIOptions) GetSubscription() *DlocalUPISubscriptionOptions {
 	if d == nil {
 		return nil
 	}
-	return d.Wallet
+	return d.Subscription
 }

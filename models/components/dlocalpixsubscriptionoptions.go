@@ -2,34 +2,34 @@
 
 package components
 
-// Frequency - Indicates the frequency unit for the subscription. Allowed values are: `WEEKLY`, `MONTHLY`, `QUARTERLY`, `SEMI_ANNUAL`, `ANNUAL`.
-type Frequency string
+// DlocalPIXSubscriptionOptionsFrequency - Indicates the frequency unit for the subscription. Allowed values are: `WEEKLY`, `MONTHLY`, `QUARTERLY`, `SEMI_ANNUAL`, `ANNUAL`.
+type DlocalPIXSubscriptionOptionsFrequency string
 
 const (
-	FrequencyWeekly     Frequency = "WEEKLY"
-	FrequencyMonthly    Frequency = "MONTHLY"
-	FrequencyQuarterly  Frequency = "QUARTERLY"
-	FrequencySemiAnnual Frequency = "SEMI_ANNUAL"
-	FrequencyAnnual     Frequency = "ANNUAL"
+	DlocalPIXSubscriptionOptionsFrequencyWeekly     DlocalPIXSubscriptionOptionsFrequency = "WEEKLY"
+	DlocalPIXSubscriptionOptionsFrequencyMonthly    DlocalPIXSubscriptionOptionsFrequency = "MONTHLY"
+	DlocalPIXSubscriptionOptionsFrequencyQuarterly  DlocalPIXSubscriptionOptionsFrequency = "QUARTERLY"
+	DlocalPIXSubscriptionOptionsFrequencySemiAnnual DlocalPIXSubscriptionOptionsFrequency = "SEMI_ANNUAL"
+	DlocalPIXSubscriptionOptionsFrequencyAnnual     DlocalPIXSubscriptionOptionsFrequency = "ANNUAL"
 )
 
-func (e Frequency) ToPointer() *Frequency {
+func (e DlocalPIXSubscriptionOptionsFrequency) ToPointer() *DlocalPIXSubscriptionOptionsFrequency {
 	return &e
 }
 
-// FrequencyValues returns every known Frequency value in schema order.
-func FrequencyValues() []Frequency {
-	return []Frequency{
-		FrequencyWeekly,
-		FrequencyMonthly,
-		FrequencyQuarterly,
-		FrequencySemiAnnual,
-		FrequencyAnnual,
+// DlocalPIXSubscriptionOptionsFrequencyValues returns every known DlocalPIXSubscriptionOptionsFrequency value in schema order.
+func DlocalPIXSubscriptionOptionsFrequencyValues() []DlocalPIXSubscriptionOptionsFrequency {
+	return []DlocalPIXSubscriptionOptionsFrequency{
+		DlocalPIXSubscriptionOptionsFrequencyWeekly,
+		DlocalPIXSubscriptionOptionsFrequencyMonthly,
+		DlocalPIXSubscriptionOptionsFrequencyQuarterly,
+		DlocalPIXSubscriptionOptionsFrequencySemiAnnual,
+		DlocalPIXSubscriptionOptionsFrequencyAnnual,
 	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
-func (e *Frequency) IsExact() bool {
+func (e *DlocalPIXSubscriptionOptionsFrequency) IsExact() bool {
 	if e != nil {
 		switch *e {
 		case "WEEKLY", "MONTHLY", "QUARTERLY", "SEMI_ANNUAL", "ANNUAL":
@@ -40,28 +40,14 @@ func (e *Frequency) IsExact() bool {
 }
 
 type DlocalPIXSubscriptionOptions struct {
+	// Defines subscription start date. Must be provided in ISO 8601 format (`YYYY-MM-DD`). If not specified, the default is the current date.
+	StartDate *string `json:"start_date,omitempty"`
+	// Defines subscription expiration date. Must be provided in ISO 8601 format (`YYYY-MM-DD`). If not provided, the subscription will not expire.
+	EndDate *string `json:"end_date,omitempty"`
 	// Passes `subscription.amount` to the dLocal API for those connectors that need it.
 	Amount *DlocalPIXSubscriptionAmountOptions `json:"amount,omitempty"`
 	// Indicates the frequency unit for the subscription. Allowed values are: `WEEKLY`, `MONTHLY`, `QUARTERLY`, `SEMI_ANNUAL`, `ANNUAL`.
-	Frequency Frequency `json:"frequency"`
-	// Defines subscription start date. Must be provided in ISO 8601 format `(YYYY-MM-DD`). If not specified, The default is the current date.
-	StartDate *string `json:"start_date,omitempty"`
-	// Defines subscription expiration date. Must be provided in ISO 8601 format `(YYYY-MM-DD`). If not provided, the subscription will not expire.
-	EndDate *string `json:"end_date,omitempty"`
-}
-
-func (d *DlocalPIXSubscriptionOptions) GetAmount() *DlocalPIXSubscriptionAmountOptions {
-	if d == nil {
-		return nil
-	}
-	return d.Amount
-}
-
-func (d *DlocalPIXSubscriptionOptions) GetFrequency() Frequency {
-	if d == nil {
-		return Frequency("")
-	}
-	return d.Frequency
+	Frequency DlocalPIXSubscriptionOptionsFrequency `json:"frequency"`
 }
 
 func (d *DlocalPIXSubscriptionOptions) GetStartDate() *string {
@@ -76,4 +62,18 @@ func (d *DlocalPIXSubscriptionOptions) GetEndDate() *string {
 		return nil
 	}
 	return d.EndDate
+}
+
+func (d *DlocalPIXSubscriptionOptions) GetAmount() *DlocalPIXSubscriptionAmountOptions {
+	if d == nil {
+		return nil
+	}
+	return d.Amount
+}
+
+func (d *DlocalPIXSubscriptionOptions) GetFrequency() DlocalPIXSubscriptionOptionsFrequency {
+	if d == nil {
+		return DlocalPIXSubscriptionOptionsFrequency("")
+	}
+	return d.Frequency
 }
