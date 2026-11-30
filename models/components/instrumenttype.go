@@ -20,6 +20,21 @@ func (e InstrumentType) ToPointer() *InstrumentType {
 	return &e
 }
 
+// InstrumentTypeValues returns every known InstrumentType value in schema order.
+func InstrumentTypeValues() []InstrumentType {
+	return []InstrumentType{
+		InstrumentTypePan,
+		InstrumentTypeCardToken,
+		InstrumentTypeRedirect,
+		InstrumentTypeRedirectToken,
+		InstrumentTypeGooglepay,
+		InstrumentTypeApplepay,
+		InstrumentTypeNetworkToken,
+		InstrumentTypePlaid,
+		InstrumentTypeBank,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *InstrumentType) IsExact() bool {
 	if e != nil {

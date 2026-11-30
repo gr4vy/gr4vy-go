@@ -32,6 +32,16 @@ const (
 func (e ListBuyerGiftCardsSortBy) ToPointer() *ListBuyerGiftCardsSortBy {
 	return &e
 }
+
+// ListBuyerGiftCardsSortByValues returns every known ListBuyerGiftCardsSortBy value in schema order.
+func ListBuyerGiftCardsSortByValues() []ListBuyerGiftCardsSortBy {
+	return []ListBuyerGiftCardsSortBy{
+		ListBuyerGiftCardsSortByLastUsedAt,
+		ListBuyerGiftCardsSortByUsageCount,
+		ListBuyerGiftCardsSortByCitLastUsedAt,
+		ListBuyerGiftCardsSortByCitUsageCount,
+	}
+}
 func (e *ListBuyerGiftCardsSortBy) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -62,6 +72,14 @@ const (
 
 func (e ListBuyerGiftCardsOrderBy) ToPointer() *ListBuyerGiftCardsOrderBy {
 	return &e
+}
+
+// ListBuyerGiftCardsOrderByValues returns every known ListBuyerGiftCardsOrderBy value in schema order.
+func ListBuyerGiftCardsOrderByValues() []ListBuyerGiftCardsOrderBy {
+	return []ListBuyerGiftCardsOrderBy{
+		ListBuyerGiftCardsOrderByAsc,
+		ListBuyerGiftCardsOrderByDesc,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

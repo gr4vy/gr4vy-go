@@ -7,16 +7,16 @@ import (
 )
 
 type ThreeDSecureDataV1 struct {
-	// The cardholder authentication value or AAV.
-	Cavv string `json:"cavv"`
-	// The ecommerce indicator for the 3DS transaction.
-	Eci string `json:"eci"`
 	// The version of 3-D Secure that was used.
 	Version string `json:"version"`
 	// For 3-D Secure version 1, the enrolment response. For 3-D Secure version 2 and above, the transaction status from the `ARes`.
 	DirectoryResponse string `json:"directory_response"`
 	// The scheme/brand of the card that is used for 3-D Secure.
 	Scheme *CardScheme `json:"scheme,omitempty"`
+	// The cardholder authentication value or AAV.
+	Cavv string `json:"cavv"`
+	// The ecommerce indicator for the 3DS transaction.
+	Eci string `json:"eci"`
 	//  The response for the 3DS authentication call.
 	AuthenticationResponse string `json:"authentication_response"`
 	// The CAVV algorithm used.
@@ -30,24 +30,10 @@ func (t ThreeDSecureDataV1) MarshalJSON() ([]byte, error) {
 }
 
 func (t *ThreeDSecureDataV1) UnmarshalJSON(data []byte) error {
-	if err := utils.UnmarshalJSON(data, &t, "", false, []string{"cavv", "eci", "version", "directory_response", "authentication_response", "cavv_algorithm", "xid"}); err != nil {
+	if err := utils.UnmarshalJSON(data, &t, "", false, []string{"version", "directory_response", "cavv", "eci", "authentication_response", "cavv_algorithm", "xid"}); err != nil {
 		return err
 	}
 	return nil
-}
-
-func (t *ThreeDSecureDataV1) GetCavv() string {
-	if t == nil {
-		return ""
-	}
-	return t.Cavv
-}
-
-func (t *ThreeDSecureDataV1) GetEci() string {
-	if t == nil {
-		return ""
-	}
-	return t.Eci
 }
 
 func (t *ThreeDSecureDataV1) GetVersion() string {
@@ -69,6 +55,20 @@ func (t *ThreeDSecureDataV1) GetScheme() *CardScheme {
 		return nil
 	}
 	return t.Scheme
+}
+
+func (t *ThreeDSecureDataV1) GetCavv() string {
+	if t == nil {
+		return ""
+	}
+	return t.Cavv
+}
+
+func (t *ThreeDSecureDataV1) GetEci() string {
+	if t == nil {
+		return ""
+	}
+	return t.Eci
 }
 
 func (t *ThreeDSecureDataV1) GetAuthenticationResponse() string {

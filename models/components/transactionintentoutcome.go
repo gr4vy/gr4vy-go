@@ -14,6 +14,15 @@ func (e TransactionIntentOutcome) ToPointer() *TransactionIntentOutcome {
 	return &e
 }
 
+// TransactionIntentOutcomeValues returns every known TransactionIntentOutcome value in schema order.
+func TransactionIntentOutcomeValues() []TransactionIntentOutcome {
+	return []TransactionIntentOutcome{
+		TransactionIntentOutcomePending,
+		TransactionIntentOutcomeSucceeded,
+		TransactionIntentOutcomeFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *TransactionIntentOutcome) IsExact() bool {
 	if e != nil {

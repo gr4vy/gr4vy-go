@@ -13,6 +13,14 @@ func (e RefundTargetType) ToPointer() *RefundTargetType {
 	return &e
 }
 
+// RefundTargetTypeValues returns every known RefundTargetType value in schema order.
+func RefundTargetTypeValues() []RefundTargetType {
+	return []RefundTargetType{
+		RefundTargetTypePaymentMethod,
+		RefundTargetTypeGiftCardRedemption,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *RefundTargetType) IsExact() bool {
 	if e != nil {

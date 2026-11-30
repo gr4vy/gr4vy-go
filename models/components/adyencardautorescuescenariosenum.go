@@ -15,6 +15,16 @@ func (e AdyenCardAutoRescueScenariosEnum) ToPointer() *AdyenCardAutoRescueScenar
 	return &e
 }
 
+// AdyenCardAutoRescueScenariosEnumValues returns every known AdyenCardAutoRescueScenariosEnum value in schema order.
+func AdyenCardAutoRescueScenariosEnumValues() []AdyenCardAutoRescueScenariosEnum {
+	return []AdyenCardAutoRescueScenariosEnum{
+		AdyenCardAutoRescueScenariosEnumAutoRescueSuccessfulFirst,
+		AdyenCardAutoRescueScenariosEnumAutoRescueSuccessfulSecond,
+		AdyenCardAutoRescueScenariosEnumAutoRescueFailed,
+		AdyenCardAutoRescueScenariosEnumAutoRescueFraud,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *AdyenCardAutoRescueScenariosEnum) IsExact() bool {
 	if e != nil {

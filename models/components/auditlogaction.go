@@ -17,6 +17,18 @@ func (e AuditLogAction) ToPointer() *AuditLogAction {
 	return &e
 }
 
+// AuditLogActionValues returns every known AuditLogAction value in schema order.
+func AuditLogActionValues() []AuditLogAction {
+	return []AuditLogAction{
+		AuditLogActionCreated,
+		AuditLogActionUpdated,
+		AuditLogActionDeleted,
+		AuditLogActionVoided,
+		AuditLogActionCanceled,
+		AuditLogActionCaptured,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *AuditLogAction) IsExact() bool {
 	if e != nil {

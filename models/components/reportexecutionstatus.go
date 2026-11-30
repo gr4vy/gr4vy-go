@@ -16,6 +16,17 @@ func (e ReportExecutionStatus) ToPointer() *ReportExecutionStatus {
 	return &e
 }
 
+// ReportExecutionStatusValues returns every known ReportExecutionStatus value in schema order.
+func ReportExecutionStatusValues() []ReportExecutionStatus {
+	return []ReportExecutionStatus{
+		ReportExecutionStatusDispatched,
+		ReportExecutionStatusFailed,
+		ReportExecutionStatusPending,
+		ReportExecutionStatusProcessing,
+		ReportExecutionStatusSucceeded,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ReportExecutionStatus) IsExact() bool {
 	if e != nil {

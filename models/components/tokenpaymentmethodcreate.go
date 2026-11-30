@@ -22,6 +22,18 @@ func (e TokenPaymentMethodCreatePreferredScheme) ToPointer() *TokenPaymentMethod
 	return &e
 }
 
+// TokenPaymentMethodCreatePreferredSchemeValues returns every known TokenPaymentMethodCreatePreferredScheme value in schema order.
+func TokenPaymentMethodCreatePreferredSchemeValues() []TokenPaymentMethodCreatePreferredScheme {
+	return []TokenPaymentMethodCreatePreferredScheme{
+		TokenPaymentMethodCreatePreferredSchemeBancontact,
+		TokenPaymentMethodCreatePreferredSchemeCarteBancaire,
+		TokenPaymentMethodCreatePreferredSchemeDankort,
+		TokenPaymentMethodCreatePreferredSchemeMastercard,
+		TokenPaymentMethodCreatePreferredSchemeVisa,
+		TokenPaymentMethodCreatePreferredSchemeEftposAustralia,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *TokenPaymentMethodCreatePreferredScheme) IsExact() bool {
 	if e != nil {

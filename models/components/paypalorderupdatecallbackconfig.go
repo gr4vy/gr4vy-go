@@ -13,6 +13,14 @@ func (e CallbackEvent) ToPointer() *CallbackEvent {
 	return &e
 }
 
+// CallbackEventValues returns every known CallbackEvent value in schema order.
+func CallbackEventValues() []CallbackEvent {
+	return []CallbackEvent{
+		CallbackEventShippingAddress,
+		CallbackEventShippingOptions,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CallbackEvent) IsExact() bool {
 	if e != nil {

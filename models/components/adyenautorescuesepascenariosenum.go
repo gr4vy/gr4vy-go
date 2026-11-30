@@ -14,6 +14,15 @@ func (e AdyenAutoRescueSepaScenariosEnum) ToPointer() *AdyenAutoRescueSepaScenar
 	return &e
 }
 
+// AdyenAutoRescueSepaScenariosEnumValues returns every known AdyenAutoRescueSepaScenariosEnum value in schema order.
+func AdyenAutoRescueSepaScenariosEnumValues() []AdyenAutoRescueSepaScenariosEnum {
+	return []AdyenAutoRescueSepaScenariosEnum{
+		AdyenAutoRescueSepaScenariosEnumAutoRescueSuccessfulFirst,
+		AdyenAutoRescueSepaScenariosEnumAutoRescueSuccessfulSecond,
+		AdyenAutoRescueSepaScenariosEnumAutoRescueFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *AdyenAutoRescueSepaScenariosEnum) IsExact() bool {
 	if e != nil {

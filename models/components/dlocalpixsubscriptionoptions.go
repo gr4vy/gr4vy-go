@@ -17,6 +17,17 @@ func (e Frequency) ToPointer() *Frequency {
 	return &e
 }
 
+// FrequencyValues returns every known Frequency value in schema order.
+func FrequencyValues() []Frequency {
+	return []Frequency{
+		FrequencyWeekly,
+		FrequencyMonthly,
+		FrequencyQuarterly,
+		FrequencySemiAnnual,
+		FrequencyAnnual,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *Frequency) IsExact() bool {
 	if e != nil {

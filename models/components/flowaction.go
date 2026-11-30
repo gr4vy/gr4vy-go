@@ -15,6 +15,16 @@ func (e FlowAction) ToPointer() *FlowAction {
 	return &e
 }
 
+// FlowActionValues returns every known FlowAction value in schema order.
+func FlowActionValues() []FlowAction {
+	return []FlowAction{
+		FlowActionSelectPaymentOptions,
+		FlowActionRouteTransaction,
+		FlowActionDeclineEarly,
+		FlowActionSkip3ds,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *FlowAction) IsExact() bool {
 	if e != nil {

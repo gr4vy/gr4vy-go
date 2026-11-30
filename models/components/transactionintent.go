@@ -13,6 +13,14 @@ func (e TransactionIntent) ToPointer() *TransactionIntent {
 	return &e
 }
 
+// TransactionIntentValues returns every known TransactionIntent value in schema order.
+func TransactionIntentValues() []TransactionIntent {
+	return []TransactionIntent{
+		TransactionIntentAuthorize,
+		TransactionIntentCapture,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *TransactionIntent) IsExact() bool {
 	if e != nil {

@@ -16,6 +16,17 @@ func (e ErrorLocation) ToPointer() *ErrorLocation {
 	return &e
 }
 
+// ErrorLocationValues returns every known ErrorLocation value in schema order.
+func ErrorLocationValues() []ErrorLocation {
+	return []ErrorLocation{
+		ErrorLocationQuery,
+		ErrorLocationBody,
+		ErrorLocationPath,
+		ErrorLocationHeader,
+		ErrorLocationUnknown,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ErrorLocation) IsExact() bool {
 	if e != nil {

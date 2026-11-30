@@ -15,6 +15,16 @@ func (e PaypalShippingOptionsItemType) ToPointer() *PaypalShippingOptionsItemTyp
 	return &e
 }
 
+// PaypalShippingOptionsItemTypeValues returns every known PaypalShippingOptionsItemType value in schema order.
+func PaypalShippingOptionsItemTypeValues() []PaypalShippingOptionsItemType {
+	return []PaypalShippingOptionsItemType{
+		PaypalShippingOptionsItemTypeShipping,
+		PaypalShippingOptionsItemTypePickup,
+		PaypalShippingOptionsItemTypePickupInStore,
+		PaypalShippingOptionsItemTypePickupFromPerson,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PaypalShippingOptionsItemType) IsExact() bool {
 	if e != nil {

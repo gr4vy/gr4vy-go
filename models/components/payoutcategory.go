@@ -12,6 +12,13 @@ func (e PayoutCategory) ToPointer() *PayoutCategory {
 	return &e
 }
 
+// PayoutCategoryValues returns every known PayoutCategory value in schema order.
+func PayoutCategoryValues() []PayoutCategory {
+	return []PayoutCategory{
+		PayoutCategoryOnlineGambling,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PayoutCategory) IsExact() bool {
 	if e != nil {

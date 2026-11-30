@@ -14,6 +14,15 @@ func (e PaymentLinkIntent) ToPointer() *PaymentLinkIntent {
 	return &e
 }
 
+// PaymentLinkIntentValues returns every known PaymentLinkIntent value in schema order.
+func PaymentLinkIntentValues() []PaymentLinkIntent {
+	return []PaymentLinkIntent{
+		PaymentLinkIntentAuthorize,
+		PaymentLinkIntentCapture,
+		PaymentLinkIntentPreferAuthorize,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PaymentLinkIntent) IsExact() bool {
 	if e != nil {

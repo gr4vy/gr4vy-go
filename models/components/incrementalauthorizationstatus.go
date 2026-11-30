@@ -14,6 +14,15 @@ func (e IncrementalAuthorizationStatus) ToPointer() *IncrementalAuthorizationSta
 	return &e
 }
 
+// IncrementalAuthorizationStatusValues returns every known IncrementalAuthorizationStatus value in schema order.
+func IncrementalAuthorizationStatusValues() []IncrementalAuthorizationStatus {
+	return []IncrementalAuthorizationStatus{
+		IncrementalAuthorizationStatusSucceeded,
+		IncrementalAuthorizationStatusFailed,
+		IncrementalAuthorizationStatusPending,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *IncrementalAuthorizationStatus) IsExact() bool {
 	if e != nil {

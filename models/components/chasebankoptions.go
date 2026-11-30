@@ -13,6 +13,14 @@ func (e AuthorizationMethod) ToPointer() *AuthorizationMethod {
 	return &e
 }
 
+// AuthorizationMethodValues returns every known AuthorizationMethod value in schema order.
+func AuthorizationMethodValues() []AuthorizationMethod {
+	return []AuthorizationMethod{
+		AuthorizationMethodMail,
+		AuthorizationMethodTelephone,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *AuthorizationMethod) IsExact() bool {
 	if e != nil {

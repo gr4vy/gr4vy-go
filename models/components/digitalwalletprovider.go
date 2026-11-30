@@ -15,6 +15,16 @@ func (e DigitalWalletProvider) ToPointer() *DigitalWalletProvider {
 	return &e
 }
 
+// DigitalWalletProviderValues returns every known DigitalWalletProvider value in schema order.
+func DigitalWalletProviderValues() []DigitalWalletProvider {
+	return []DigitalWalletProvider{
+		DigitalWalletProviderApple,
+		DigitalWalletProviderGoogle,
+		DigitalWalletProviderClickToPay,
+		DigitalWalletProviderPaze,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *DigitalWalletProvider) IsExact() bool {
 	if e != nil {

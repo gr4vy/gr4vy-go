@@ -13,6 +13,14 @@ func (e CreateSessionStatus) ToPointer() *CreateSessionStatus {
 	return &e
 }
 
+// CreateSessionStatusValues returns every known CreateSessionStatus value in schema order.
+func CreateSessionStatusValues() []CreateSessionStatus {
+	return []CreateSessionStatus{
+		CreateSessionStatusSucceeded,
+		CreateSessionStatusFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CreateSessionStatus) IsExact() bool {
 	if e != nil {

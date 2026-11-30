@@ -18,6 +18,14 @@ func (e TicketDeliveryMethod) ToPointer() *TicketDeliveryMethod {
 	return &e
 }
 
+// TicketDeliveryMethodValues returns every known TicketDeliveryMethod value in schema order.
+func TicketDeliveryMethodValues() []TicketDeliveryMethod {
+	return []TicketDeliveryMethod{
+		TicketDeliveryMethodElectronic,
+		TicketDeliveryMethodOther,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *TicketDeliveryMethod) IsExact() bool {
 	if e != nil {

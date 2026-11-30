@@ -14,6 +14,15 @@ func (e CancelStatus) ToPointer() *CancelStatus {
 	return &e
 }
 
+// CancelStatusValues returns every known CancelStatus value in schema order.
+func CancelStatusValues() []CancelStatus {
+	return []CancelStatus{
+		CancelStatusSucceeded,
+		CancelStatusPending,
+		CancelStatusFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CancelStatus) IsExact() bool {
 	if e != nil {

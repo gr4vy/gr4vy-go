@@ -13,6 +13,14 @@ func (e DeliveredTo) ToPointer() *DeliveredTo {
 	return &e
 }
 
+// DeliveredToValues returns every known DeliveredTo value in schema order.
+func DeliveredToValues() []DeliveredTo {
+	return []DeliveredTo{
+		DeliveredToShippingAddress,
+		DeliveredToStorePickup,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *DeliveredTo) IsExact() bool {
 	if e != nil {

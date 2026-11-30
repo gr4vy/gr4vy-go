@@ -20,6 +20,21 @@ func (e TransactionStatus) ToPointer() *TransactionStatus {
 	return &e
 }
 
+// TransactionStatusValues returns every known TransactionStatus value in schema order.
+func TransactionStatusValues() []TransactionStatus {
+	return []TransactionStatus{
+		TransactionStatusProcessing,
+		TransactionStatusAuthorizationSucceeded,
+		TransactionStatusAuthorizationDeclined,
+		TransactionStatusAuthorizationFailed,
+		TransactionStatusAuthorizationVoided,
+		TransactionStatusAuthorizationVoidPending,
+		TransactionStatusCaptureSucceeded,
+		TransactionStatusCapturePending,
+		TransactionStatusBuyerApprovalPending,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *TransactionStatus) IsExact() bool {
 	if e != nil {

@@ -17,6 +17,17 @@ func (e TransactionPaymentSource) ToPointer() *TransactionPaymentSource {
 	return &e
 }
 
+// TransactionPaymentSourceValues returns every known TransactionPaymentSource value in schema order.
+func TransactionPaymentSourceValues() []TransactionPaymentSource {
+	return []TransactionPaymentSource{
+		TransactionPaymentSourceEcommerce,
+		TransactionPaymentSourceMoto,
+		TransactionPaymentSourceRecurring,
+		TransactionPaymentSourceInstallment,
+		TransactionPaymentSourceCardOnFile,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *TransactionPaymentSource) IsExact() bool {
 	if e != nil {

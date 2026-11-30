@@ -14,6 +14,14 @@ func (e DlocalPIXSubscriptionAmountOptionsType) ToPointer() *DlocalPIXSubscripti
 	return &e
 }
 
+// DlocalPIXSubscriptionAmountOptionsTypeValues returns every known DlocalPIXSubscriptionAmountOptionsType value in schema order.
+func DlocalPIXSubscriptionAmountOptionsTypeValues() []DlocalPIXSubscriptionAmountOptionsType {
+	return []DlocalPIXSubscriptionAmountOptionsType{
+		DlocalPIXSubscriptionAmountOptionsTypeFixed,
+		DlocalPIXSubscriptionAmountOptionsTypeVariable,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *DlocalPIXSubscriptionAmountOptionsType) IsExact() bool {
 	if e != nil {

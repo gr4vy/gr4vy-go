@@ -13,6 +13,14 @@ func (e ReportCreatorType) ToPointer() *ReportCreatorType {
 	return &e
 }
 
+// ReportCreatorTypeValues returns every known ReportCreatorType value in schema order.
+func ReportCreatorTypeValues() []ReportCreatorType {
+	return []ReportCreatorType{
+		ReportCreatorTypeUser,
+		ReportCreatorTypePrivateKey,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ReportCreatorType) IsExact() bool {
 	if e != nil {

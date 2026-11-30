@@ -16,6 +16,16 @@ func (e RiskifiedAccountType) ToPointer() *RiskifiedAccountType {
 	return &e
 }
 
+// RiskifiedAccountTypeValues returns every known RiskifiedAccountType value in schema order.
+func RiskifiedAccountTypeValues() []RiskifiedAccountType {
+	return []RiskifiedAccountType{
+		RiskifiedAccountTypeGuest,
+		RiskifiedAccountTypeRegistered,
+		RiskifiedAccountTypePremium,
+		RiskifiedAccountTypeBusiness,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *RiskifiedAccountType) IsExact() bool {
 	if e != nil {

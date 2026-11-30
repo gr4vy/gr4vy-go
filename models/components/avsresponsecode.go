@@ -17,6 +17,18 @@ func (e AVSResponseCode) ToPointer() *AVSResponseCode {
 	return &e
 }
 
+// AVSResponseCodeValues returns every known AVSResponseCode value in schema order.
+func AVSResponseCodeValues() []AVSResponseCode {
+	return []AVSResponseCode{
+		AVSResponseCodeMatch,
+		AVSResponseCodeNoMatch,
+		AVSResponseCodePartialMatchAddress,
+		AVSResponseCodePartialMatchPostcode,
+		AVSResponseCodePartialMatchName,
+		AVSResponseCodeUnavailable,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *AVSResponseCode) IsExact() bool {
 	if e != nil {

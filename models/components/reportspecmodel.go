@@ -16,6 +16,17 @@ func (e ReportSpecModel) ToPointer() *ReportSpecModel {
 	return &e
 }
 
+// ReportSpecModelValues returns every known ReportSpecModel value in schema order.
+func ReportSpecModelValues() []ReportSpecModel {
+	return []ReportSpecModel{
+		ReportSpecModelTransactions,
+		ReportSpecModelTransactionRetries,
+		ReportSpecModelDetailedSettlement,
+		ReportSpecModelAccountsReceivables,
+		ReportSpecModelAiInsights,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ReportSpecModel) IsExact() bool {
 	if e != nil {

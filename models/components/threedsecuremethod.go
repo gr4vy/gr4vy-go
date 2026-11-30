@@ -13,6 +13,14 @@ func (e ThreeDSecureMethod) ToPointer() *ThreeDSecureMethod {
 	return &e
 }
 
+// ThreeDSecureMethodValues returns every known ThreeDSecureMethod value in schema order.
+func ThreeDSecureMethodValues() []ThreeDSecureMethod {
+	return []ThreeDSecureMethod{
+		ThreeDSecureMethodChallenge,
+		ThreeDSecureMethodFrictionless,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ThreeDSecureMethod) IsExact() bool {
 	if e != nil {

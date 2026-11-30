@@ -13,6 +13,14 @@ func (e CertificateAlgorithm) ToPointer() *CertificateAlgorithm {
 	return &e
 }
 
+// CertificateAlgorithmValues returns every known CertificateAlgorithm value in schema order.
+func CertificateAlgorithmValues() []CertificateAlgorithm {
+	return []CertificateAlgorithm{
+		CertificateAlgorithmEcdsa,
+		CertificateAlgorithmRsa,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CertificateAlgorithm) IsExact() bool {
 	if e != nil {

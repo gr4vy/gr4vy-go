@@ -7,20 +7,20 @@ import (
 )
 
 type ThreeDSecureDataV2 struct {
-	// The cardholder authentication value or AAV.
-	Cavv string `json:"cavv"`
-	// The ecommerce indicator for the 3DS transaction.
-	Eci string `json:"eci"`
 	// The version of 3-D Secure that was used.
 	Version string `json:"version"`
 	// For 3-D Secure version 1, the enrolment response. For 3-D Secure version 2 and above, the transaction status from the `ARes`.
 	DirectoryResponse string `json:"directory_response"`
 	// The scheme/brand of the card that is used for 3-D Secure.
 	Scheme *CardScheme `json:"scheme,omitempty"`
+	// The cardholder authentication value or AAV. May be null or omitted when `directory_response` is `I`.
+	Cavv *string `json:"cavv,omitempty"`
+	// The ecommerce indicator for the 3DS transaction. May be null or omitted when `directory_response` is `I`.
+	Eci *string `json:"eci,omitempty"`
 	// The transaction status after a the 3DS challenge. This will be null in case of a frictionless 3DS flow.
 	AuthenticationResponse *string `json:"authentication_response,omitempty"`
-	// The transaction identifier.
-	DirectoryTransactionID string `json:"directory_transaction_id"`
+	// The transaction identifier. May be null or omitted when `directory_response` is `I`.
+	DirectoryTransactionID *string `json:"directory_transaction_id,omitempty"`
 }
 
 func (t ThreeDSecureDataV2) MarshalJSON() ([]byte, error) {
@@ -28,24 +28,10 @@ func (t ThreeDSecureDataV2) MarshalJSON() ([]byte, error) {
 }
 
 func (t *ThreeDSecureDataV2) UnmarshalJSON(data []byte) error {
-	if err := utils.UnmarshalJSON(data, &t, "", false, []string{"cavv", "eci", "version", "directory_response", "directory_transaction_id"}); err != nil {
+	if err := utils.UnmarshalJSON(data, &t, "", false, []string{"version", "directory_response"}); err != nil {
 		return err
 	}
 	return nil
-}
-
-func (t *ThreeDSecureDataV2) GetCavv() string {
-	if t == nil {
-		return ""
-	}
-	return t.Cavv
-}
-
-func (t *ThreeDSecureDataV2) GetEci() string {
-	if t == nil {
-		return ""
-	}
-	return t.Eci
 }
 
 func (t *ThreeDSecureDataV2) GetVersion() string {
@@ -69,6 +55,20 @@ func (t *ThreeDSecureDataV2) GetScheme() *CardScheme {
 	return t.Scheme
 }
 
+func (t *ThreeDSecureDataV2) GetCavv() *string {
+	if t == nil {
+		return nil
+	}
+	return t.Cavv
+}
+
+func (t *ThreeDSecureDataV2) GetEci() *string {
+	if t == nil {
+		return nil
+	}
+	return t.Eci
+}
+
 func (t *ThreeDSecureDataV2) GetAuthenticationResponse() *string {
 	if t == nil {
 		return nil
@@ -76,9 +76,9 @@ func (t *ThreeDSecureDataV2) GetAuthenticationResponse() *string {
 	return t.AuthenticationResponse
 }
 
-func (t *ThreeDSecureDataV2) GetDirectoryTransactionID() string {
+func (t *ThreeDSecureDataV2) GetDirectoryTransactionID() *string {
 	if t == nil {
-		return ""
+		return nil
 	}
 	return t.DirectoryTransactionID
 }

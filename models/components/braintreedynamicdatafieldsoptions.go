@@ -13,6 +13,14 @@ func (e VaultPaymentMethodCriteria) ToPointer() *VaultPaymentMethodCriteria {
 	return &e
 }
 
+// VaultPaymentMethodCriteriaValues returns every known VaultPaymentMethodCriteria value in schema order.
+func VaultPaymentMethodCriteriaValues() []VaultPaymentMethodCriteria {
+	return []VaultPaymentMethodCriteria{
+		VaultPaymentMethodCriteriaAlways,
+		VaultPaymentMethodCriteriaOnSuccessfulTransaction,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *VaultPaymentMethodCriteria) IsExact() bool {
 	if e != nil {

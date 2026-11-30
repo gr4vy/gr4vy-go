@@ -14,6 +14,15 @@ func (e ForterAntiFraudOptionsDeliveryType) ToPointer() *ForterAntiFraudOptionsD
 	return &e
 }
 
+// ForterAntiFraudOptionsDeliveryTypeValues returns every known ForterAntiFraudOptionsDeliveryType value in schema order.
+func ForterAntiFraudOptionsDeliveryTypeValues() []ForterAntiFraudOptionsDeliveryType {
+	return []ForterAntiFraudOptionsDeliveryType{
+		ForterAntiFraudOptionsDeliveryTypeDigital,
+		ForterAntiFraudOptionsDeliveryTypePhysical,
+		ForterAntiFraudOptionsDeliveryTypeHybrid,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ForterAntiFraudOptionsDeliveryType) IsExact() bool {
 	if e != nil {
