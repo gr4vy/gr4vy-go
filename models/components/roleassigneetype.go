@@ -13,6 +13,14 @@ func (e RoleAssigneeType) ToPointer() *RoleAssigneeType {
 	return &e
 }
 
+// RoleAssigneeTypeValues returns every known RoleAssigneeType value in schema order.
+func RoleAssigneeTypeValues() []RoleAssigneeType {
+	return []RoleAssigneeType{
+		RoleAssigneeTypeUser,
+		RoleAssigneeTypeAPIKeyPair,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *RoleAssigneeType) IsExact() bool {
 	if e != nil {

@@ -17,6 +17,18 @@ func (e DefinitionFieldFormat) ToPointer() *DefinitionFieldFormat {
 	return &e
 }
 
+// DefinitionFieldFormatValues returns every known DefinitionFieldFormat value in schema order.
+func DefinitionFieldFormatValues() []DefinitionFieldFormat {
+	return []DefinitionFieldFormat{
+		DefinitionFieldFormatText,
+		DefinitionFieldFormatMultiline,
+		DefinitionFieldFormatFile,
+		DefinitionFieldFormatNumber,
+		DefinitionFieldFormatTimezone,
+		DefinitionFieldFormatBoolean,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *DefinitionFieldFormat) IsExact() bool {
 	if e != nil {

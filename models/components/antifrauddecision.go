@@ -18,6 +18,19 @@ func (e AntiFraudDecision) ToPointer() *AntiFraudDecision {
 	return &e
 }
 
+// AntiFraudDecisionValues returns every known AntiFraudDecision value in schema order.
+func AntiFraudDecisionValues() []AntiFraudDecision {
+	return []AntiFraudDecision{
+		AntiFraudDecisionAccept,
+		AntiFraudDecisionError,
+		AntiFraudDecisionException,
+		AntiFraudDecisionReject,
+		AntiFraudDecisionReview,
+		AntiFraudDecisionSkipped,
+		AntiFraudDecisionPending,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *AntiFraudDecision) IsExact() bool {
 	if e != nil {

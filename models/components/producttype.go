@@ -19,6 +19,20 @@ func (e ProductType) ToPointer() *ProductType {
 	return &e
 }
 
+// ProductTypeValues returns every known ProductType value in schema order.
+func ProductTypeValues() []ProductType {
+	return []ProductType{
+		ProductTypePhysical,
+		ProductTypeDiscount,
+		ProductTypeShippingFee,
+		ProductTypeSalesTax,
+		ProductTypeDigital,
+		ProductTypeGiftCard,
+		ProductTypeStoreCredit,
+		ProductTypeSurcharge,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ProductType) IsExact() bool {
 	if e != nil {

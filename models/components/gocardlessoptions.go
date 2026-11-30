@@ -23,6 +23,24 @@ func (e PurposeCode) ToPointer() *PurposeCode {
 	return &e
 }
 
+// PurposeCodeValues returns every known PurposeCode value in schema order.
+func PurposeCodeValues() []PurposeCode {
+	return []PurposeCode{
+		PurposeCodeMortgage,
+		PurposeCodeUtility,
+		PurposeCodeLoan,
+		PurposeCodeDependantSupport,
+		PurposeCodeGambling,
+		PurposeCodeRetail,
+		PurposeCodeSalary,
+		PurposeCodePersonal,
+		PurposeCodeGovernment,
+		PurposeCodePension,
+		PurposeCodeTax,
+		PurposeCodeOther,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PurposeCode) IsExact() bool {
 	if e != nil {

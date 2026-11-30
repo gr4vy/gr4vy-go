@@ -15,6 +15,16 @@ func (e VoidStatus) ToPointer() *VoidStatus {
 	return &e
 }
 
+// VoidStatusValues returns every known VoidStatus value in schema order.
+func VoidStatusValues() []VoidStatus {
+	return []VoidStatus{
+		VoidStatusSucceeded,
+		VoidStatusPending,
+		VoidStatusDeclined,
+		VoidStatusFailed,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *VoidStatus) IsExact() bool {
 	if e != nil {

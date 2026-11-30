@@ -16,6 +16,16 @@ func (e Interval) ToPointer() *Interval {
 	return &e
 }
 
+// IntervalValues returns every known Interval value in schema order.
+func IntervalValues() []Interval {
+	return []Interval{
+		IntervalDay,
+		IntervalWeek,
+		IntervalMonth,
+		IntervalYear,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *Interval) IsExact() bool {
 	if e != nil {

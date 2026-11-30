@@ -22,6 +22,18 @@ func (e CardWithURLPaymentMethodCreatePreferredScheme) ToPointer() *CardWithURLP
 	return &e
 }
 
+// CardWithURLPaymentMethodCreatePreferredSchemeValues returns every known CardWithURLPaymentMethodCreatePreferredScheme value in schema order.
+func CardWithURLPaymentMethodCreatePreferredSchemeValues() []CardWithURLPaymentMethodCreatePreferredScheme {
+	return []CardWithURLPaymentMethodCreatePreferredScheme{
+		CardWithURLPaymentMethodCreatePreferredSchemeBancontact,
+		CardWithURLPaymentMethodCreatePreferredSchemeCarteBancaire,
+		CardWithURLPaymentMethodCreatePreferredSchemeDankort,
+		CardWithURLPaymentMethodCreatePreferredSchemeMastercard,
+		CardWithURLPaymentMethodCreatePreferredSchemeVisa,
+		CardWithURLPaymentMethodCreatePreferredSchemeEftposAustralia,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CardWithURLPaymentMethodCreatePreferredScheme) IsExact() bool {
 	if e != nil {

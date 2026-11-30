@@ -14,6 +14,14 @@ func (e UserDevice) ToPointer() *UserDevice {
 	return &e
 }
 
+// UserDeviceValues returns every known UserDevice value in schema order.
+func UserDeviceValues() []UserDevice {
+	return []UserDevice{
+		UserDeviceDesktop,
+		UserDeviceMobile,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *UserDevice) IsExact() bool {
 	if e != nil {

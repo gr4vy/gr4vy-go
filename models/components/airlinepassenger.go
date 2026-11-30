@@ -18,6 +18,14 @@ func (e AgeGroup) ToPointer() *AgeGroup {
 	return &e
 }
 
+// AgeGroupValues returns every known AgeGroup value in schema order.
+func AgeGroupValues() []AgeGroup {
+	return []AgeGroup{
+		AgeGroupAdult,
+		AgeGroupInfant,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *AgeGroup) IsExact() bool {
 	if e != nil {

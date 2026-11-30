@@ -16,6 +16,17 @@ func (e PaymentMethodStatus) ToPointer() *PaymentMethodStatus {
 	return &e
 }
 
+// PaymentMethodStatusValues returns every known PaymentMethodStatus value in schema order.
+func PaymentMethodStatusValues() []PaymentMethodStatus {
+	return []PaymentMethodStatus{
+		PaymentMethodStatusProcessing,
+		PaymentMethodStatusBuyerApprovalRequired,
+		PaymentMethodStatusSucceeded,
+		PaymentMethodStatusFailed,
+		PaymentMethodStatusPaused,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PaymentMethodStatus) IsExact() bool {
 	if e != nil {

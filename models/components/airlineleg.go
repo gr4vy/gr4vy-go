@@ -18,6 +18,14 @@ func (e RouteType) ToPointer() *RouteType {
 	return &e
 }
 
+// RouteTypeValues returns every known RouteType value in schema order.
+func RouteTypeValues() []RouteType {
+	return []RouteType{
+		RouteTypeRoundTrip,
+		RouteTypeOneWay,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *RouteType) IsExact() bool {
 	if e != nil {

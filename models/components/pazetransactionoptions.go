@@ -13,6 +13,14 @@ func (e PazeTransactionOptionsBillingPreference) ToPointer() *PazeTransactionOpt
 	return &e
 }
 
+// PazeTransactionOptionsBillingPreferenceValues returns every known PazeTransactionOptionsBillingPreference value in schema order.
+func PazeTransactionOptionsBillingPreferenceValues() []PazeTransactionOptionsBillingPreference {
+	return []PazeTransactionOptionsBillingPreference{
+		PazeTransactionOptionsBillingPreferenceAll,
+		PazeTransactionOptionsBillingPreferenceNone,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PazeTransactionOptionsBillingPreference) IsExact() bool {
 	if e != nil {
@@ -33,6 +41,14 @@ const (
 
 func (e PayloadTypeIndicator) ToPointer() *PayloadTypeIndicator {
 	return &e
+}
+
+// PayloadTypeIndicatorValues returns every known PayloadTypeIndicator value in schema order.
+func PayloadTypeIndicatorValues() []PayloadTypeIndicator {
+	return []PayloadTypeIndicator{
+		PayloadTypeIndicatorID,
+		PayloadTypeIndicatorPayment,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

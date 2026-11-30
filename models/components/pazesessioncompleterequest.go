@@ -15,6 +15,15 @@ func (e PazeSessionCompleteRequestTransactiontype) ToPointer() *PazeSessionCompl
 	return &e
 }
 
+// PazeSessionCompleteRequestTransactiontypeValues returns every known PazeSessionCompleteRequestTransactiontype value in schema order.
+func PazeSessionCompleteRequestTransactiontypeValues() []PazeSessionCompleteRequestTransactiontype {
+	return []PazeSessionCompleteRequestTransactiontype{
+		PazeSessionCompleteRequestTransactiontypePurchase,
+		PazeSessionCompleteRequestTransactiontypeCardOnFile,
+		PazeSessionCompleteRequestTransactiontypeBoth,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PazeSessionCompleteRequestTransactiontype) IsExact() bool {
 	if e != nil {
@@ -36,6 +45,15 @@ const (
 
 func (e ProcessingNetwork) ToPointer() *ProcessingNetwork {
 	return &e
+}
+
+// ProcessingNetworkValues returns every known ProcessingNetwork value in schema order.
+func ProcessingNetworkValues() []ProcessingNetwork {
+	return []ProcessingNetwork{
+		ProcessingNetworkVisa,
+		ProcessingNetworkMastercard,
+		ProcessingNetworkDiscover,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

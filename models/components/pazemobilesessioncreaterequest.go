@@ -19,6 +19,15 @@ func (e Intent) ToPointer() *Intent {
 	return &e
 }
 
+// IntentValues returns every known Intent value in schema order.
+func IntentValues() []Intent {
+	return []Intent{
+		IntentReviewAndPay,
+		IntentExpressCheckout,
+		IntentAddCard,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *Intent) IsExact() bool {
 	if e != nil {
@@ -42,6 +51,15 @@ func (e PazeMobileSessionCreateRequestTransactionType) ToPointer() *PazeMobileSe
 	return &e
 }
 
+// PazeMobileSessionCreateRequestTransactionTypeValues returns every known PazeMobileSessionCreateRequestTransactionType value in schema order.
+func PazeMobileSessionCreateRequestTransactionTypeValues() []PazeMobileSessionCreateRequestTransactionType {
+	return []PazeMobileSessionCreateRequestTransactionType{
+		PazeMobileSessionCreateRequestTransactionTypePurchase,
+		PazeMobileSessionCreateRequestTransactionTypeCardOnFile,
+		PazeMobileSessionCreateRequestTransactionTypeBoth,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PazeMobileSessionCreateRequestTransactionType) IsExact() bool {
 	if e != nil {
@@ -62,6 +80,14 @@ const (
 
 func (e ShippingPreference) ToPointer() *ShippingPreference {
 	return &e
+}
+
+// ShippingPreferenceValues returns every known ShippingPreference value in schema order.
+func ShippingPreferenceValues() []ShippingPreference {
+	return []ShippingPreference{
+		ShippingPreferenceAll,
+		ShippingPreferenceNone,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.
@@ -87,6 +113,15 @@ func (e PazeMobileSessionCreateRequestBillingPreference) ToPointer() *PazeMobile
 	return &e
 }
 
+// PazeMobileSessionCreateRequestBillingPreferenceValues returns every known PazeMobileSessionCreateRequestBillingPreference value in schema order.
+func PazeMobileSessionCreateRequestBillingPreferenceValues() []PazeMobileSessionCreateRequestBillingPreference {
+	return []PazeMobileSessionCreateRequestBillingPreference{
+		PazeMobileSessionCreateRequestBillingPreferenceAll,
+		PazeMobileSessionCreateRequestBillingPreferenceZipCountry,
+		PazeMobileSessionCreateRequestBillingPreferenceNone,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *PazeMobileSessionCreateRequestBillingPreference) IsExact() bool {
 	if e != nil {
@@ -107,6 +142,14 @@ const (
 
 func (e AcceptedPaymentCardNetwork) ToPointer() *AcceptedPaymentCardNetwork {
 	return &e
+}
+
+// AcceptedPaymentCardNetworkValues returns every known AcceptedPaymentCardNetwork value in schema order.
+func AcceptedPaymentCardNetworkValues() []AcceptedPaymentCardNetwork {
+	return []AcceptedPaymentCardNetwork{
+		AcceptedPaymentCardNetworkVisa,
+		AcceptedPaymentCardNetworkMastercard,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

@@ -15,6 +15,16 @@ func (e NetworkTokenStatus) ToPointer() *NetworkTokenStatus {
 	return &e
 }
 
+// NetworkTokenStatusValues returns every known NetworkTokenStatus value in schema order.
+func NetworkTokenStatusValues() []NetworkTokenStatus {
+	return []NetworkTokenStatus{
+		NetworkTokenStatusActive,
+		NetworkTokenStatusInactive,
+		NetworkTokenStatusSuspended,
+		NetworkTokenStatusDeleted,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *NetworkTokenStatus) IsExact() bool {
 	if e != nil {

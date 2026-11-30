@@ -16,6 +16,17 @@ func (e ThreeDSecureStatus) ToPointer() *ThreeDSecureStatus {
 	return &e
 }
 
+// ThreeDSecureStatusValues returns every known ThreeDSecureStatus value in schema order.
+func ThreeDSecureStatusValues() []ThreeDSecureStatus {
+	return []ThreeDSecureStatus{
+		ThreeDSecureStatusSetupError,
+		ThreeDSecureStatusError,
+		ThreeDSecureStatusDeclined,
+		ThreeDSecureStatusCancelled,
+		ThreeDSecureStatusComplete,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ThreeDSecureStatus) IsExact() bool {
 	if e != nil {

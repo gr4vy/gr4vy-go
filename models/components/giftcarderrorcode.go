@@ -35,6 +35,29 @@ func (e GiftCardErrorCode) ToPointer() *GiftCardErrorCode {
 	return &e
 }
 
+// GiftCardErrorCodeValues returns every known GiftCardErrorCode value in schema order.
+func GiftCardErrorCodeValues() []GiftCardErrorCode {
+	return []GiftCardErrorCode{
+		GiftCardErrorCodeInvalidGiftCard,
+		GiftCardErrorCodeExpiredCard,
+		GiftCardErrorCodeInactiveCard,
+		GiftCardErrorCodeInvalidServiceCredentials,
+		GiftCardErrorCodeInvalidAmount,
+		GiftCardErrorCodeIncorrectCurrency,
+		GiftCardErrorCodeInsufficientFunds,
+		GiftCardErrorCodeInvalidServiceConfiguration,
+		GiftCardErrorCodeOperationCanceled,
+		GiftCardErrorCodeServiceError,
+		GiftCardErrorCodeServiceNetworkError,
+		GiftCardErrorCodeUnknownError,
+		GiftCardErrorCodeMaxGiftCardsReached,
+		GiftCardErrorCodeSuspectedFraud,
+		GiftCardErrorCodeCanceledPaymentMethod,
+		GiftCardErrorCodeDuplicateTransaction,
+		GiftCardErrorCodeUnexpectedState,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *GiftCardErrorCode) IsExact() bool {
 	if e != nil {

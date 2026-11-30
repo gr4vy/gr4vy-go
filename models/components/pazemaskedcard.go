@@ -14,6 +14,14 @@ func (e Paymentcardtype) ToPointer() *Paymentcardtype {
 	return &e
 }
 
+// PaymentcardtypeValues returns every known Paymentcardtype value in schema order.
+func PaymentcardtypeValues() []Paymentcardtype {
+	return []Paymentcardtype{
+		PaymentcardtypeCredit,
+		PaymentcardtypeDebit,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *Paymentcardtype) IsExact() bool {
 	if e != nil {
@@ -38,6 +46,15 @@ func (e Paymentcardbrand) ToPointer() *Paymentcardbrand {
 	return &e
 }
 
+// PaymentcardbrandValues returns every known Paymentcardbrand value in schema order.
+func PaymentcardbrandValues() []Paymentcardbrand {
+	return []Paymentcardbrand{
+		PaymentcardbrandVisa,
+		PaymentcardbrandMastercard,
+		PaymentcardbrandDiscover,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *Paymentcardbrand) IsExact() bool {
 	if e != nil {
@@ -60,6 +77,15 @@ const (
 
 func (e Paymentcardnetwork) ToPointer() *Paymentcardnetwork {
 	return &e
+}
+
+// PaymentcardnetworkValues returns every known Paymentcardnetwork value in schema order.
+func PaymentcardnetworkValues() []Paymentcardnetwork {
+	return []Paymentcardnetwork{
+		PaymentcardnetworkVisa,
+		PaymentcardnetworkMastercard,
+		PaymentcardnetworkDiscover,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

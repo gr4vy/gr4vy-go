@@ -14,6 +14,15 @@ func (e ForterAntiFraudOptionsCartItemDeliveryDetailsDeliveryType) ToPointer() *
 	return &e
 }
 
+// ForterAntiFraudOptionsCartItemDeliveryDetailsDeliveryTypeValues returns every known ForterAntiFraudOptionsCartItemDeliveryDetailsDeliveryType value in schema order.
+func ForterAntiFraudOptionsCartItemDeliveryDetailsDeliveryTypeValues() []ForterAntiFraudOptionsCartItemDeliveryDetailsDeliveryType {
+	return []ForterAntiFraudOptionsCartItemDeliveryDetailsDeliveryType{
+		ForterAntiFraudOptionsCartItemDeliveryDetailsDeliveryTypeDigital,
+		ForterAntiFraudOptionsCartItemDeliveryDetailsDeliveryTypePhysical,
+		ForterAntiFraudOptionsCartItemDeliveryDetailsDeliveryTypeHybrid,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ForterAntiFraudOptionsCartItemDeliveryDetailsDeliveryType) IsExact() bool {
 	if e != nil {

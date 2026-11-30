@@ -15,6 +15,16 @@ func (e IntegrationClient) ToPointer() *IntegrationClient {
 	return &e
 }
 
+// IntegrationClientValues returns every known IntegrationClient value in schema order.
+func IntegrationClientValues() []IntegrationClient {
+	return []IntegrationClient{
+		IntegrationClientRedirect,
+		IntegrationClientWeb,
+		IntegrationClientAndroid,
+		IntegrationClientIos,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *IntegrationClient) IsExact() bool {
 	if e != nil {

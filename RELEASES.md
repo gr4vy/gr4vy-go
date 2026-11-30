@@ -2789,3 +2789,13 @@ Based on:
 - [go v1.14.27] .
 ### Releases
 - [Go v1.14.27] https://github.com/gr4vy/gr4vy-go/releases/tag/v1.14.27 - .
+
+## 2026-11-30 13:52:48
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.813.1 (2.969.4) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [go v1.14.28] .
+### Releases
+- [Go v1.14.28] https://github.com/gr4vy/gr4vy-go/releases/tag/v1.14.28 - .

@@ -14,6 +14,15 @@ func (e SecCode) ToPointer() *SecCode {
 	return &e
 }
 
+// SecCodeValues returns every known SecCode value in schema order.
+func SecCodeValues() []SecCode {
+	return []SecCode{
+		SecCodeWebDebit,
+		SecCodeTelDebit,
+		SecCodePpdDebit,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SecCode) IsExact() bool {
 	if e != nil {

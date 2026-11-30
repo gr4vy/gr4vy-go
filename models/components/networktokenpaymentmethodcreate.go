@@ -17,6 +17,14 @@ func (e CardSource) ToPointer() *CardSource {
 	return &e
 }
 
+// CardSourceValues returns every known CardSource value in schema order.
+func CardSourceValues() []CardSource {
+	return []CardSource{
+		CardSourceApplePay,
+		CardSourceGooglePay,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CardSource) IsExact() bool {
 	if e != nil {

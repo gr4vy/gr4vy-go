@@ -15,6 +15,16 @@ func (e CVVResponseCode) ToPointer() *CVVResponseCode {
 	return &e
 }
 
+// CVVResponseCodeValues returns every known CVVResponseCode value in schema order.
+func CVVResponseCodeValues() []CVVResponseCode {
+	return []CVVResponseCode{
+		CVVResponseCodeMatch,
+		CVVResponseCodeNoMatch,
+		CVVResponseCodeUnavailable,
+		CVVResponseCodeNotProvided,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CVVResponseCode) IsExact() bool {
 	if e != nil {

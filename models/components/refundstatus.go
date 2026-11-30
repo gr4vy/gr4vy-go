@@ -16,6 +16,17 @@ func (e RefundStatus) ToPointer() *RefundStatus {
 	return &e
 }
 
+// RefundStatusValues returns every known RefundStatus value in schema order.
+func RefundStatusValues() []RefundStatus {
+	return []RefundStatus{
+		RefundStatusProcessing,
+		RefundStatusSucceeded,
+		RefundStatusFailed,
+		RefundStatusDeclined,
+		RefundStatusVoided,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *RefundStatus) IsExact() bool {
 	if e != nil {

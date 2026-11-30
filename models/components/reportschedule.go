@@ -15,6 +15,16 @@ func (e ReportSchedule) ToPointer() *ReportSchedule {
 	return &e
 }
 
+// ReportScheduleValues returns every known ReportSchedule value in schema order.
+func ReportScheduleValues() []ReportSchedule {
+	return []ReportSchedule{
+		ReportScheduleDaily,
+		ReportScheduleMonthly,
+		ReportScheduleOnce,
+		ReportScheduleWeekly,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ReportSchedule) IsExact() bool {
 	if e != nil {

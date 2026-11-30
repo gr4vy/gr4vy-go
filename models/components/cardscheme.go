@@ -37,6 +37,38 @@ func (e CardScheme) ToPointer() *CardScheme {
 	return &e
 }
 
+// CardSchemeValues returns every known CardScheme value in schema order.
+func CardSchemeValues() []CardScheme {
+	return []CardScheme{
+		CardSchemeAccel,
+		CardSchemeAmex,
+		CardSchemeBancontact,
+		CardSchemeCarteBancaire,
+		CardSchemeCirrus,
+		CardSchemeCuliance,
+		CardSchemeDankort,
+		CardSchemeDinacard,
+		CardSchemeDinersClub,
+		CardSchemeDiscover,
+		CardSchemeEftposAustralia,
+		CardSchemeElo,
+		CardSchemeHipercard,
+		CardSchemeJcb,
+		CardSchemeMaestro,
+		CardSchemeMastercard,
+		CardSchemeMir,
+		CardSchemeNyce,
+		CardSchemeOther,
+		CardSchemePulse,
+		CardSchemeQcard,
+		CardSchemeRupay,
+		CardSchemeStar,
+		CardSchemeUatp,
+		CardSchemeUnionpay,
+		CardSchemeVisa,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CardScheme) IsExact() bool {
 	if e != nil {

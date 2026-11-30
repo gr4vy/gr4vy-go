@@ -20,6 +20,20 @@ func (e SubscriptionFrequencyUnit) ToPointer() *SubscriptionFrequencyUnit {
 	return &e
 }
 
+// SubscriptionFrequencyUnitValues returns every known SubscriptionFrequencyUnit value in schema order.
+func SubscriptionFrequencyUnitValues() []SubscriptionFrequencyUnit {
+	return []SubscriptionFrequencyUnit{
+		SubscriptionFrequencyUnitMonth,
+		SubscriptionFrequencyUnitWeek,
+		SubscriptionFrequencyUnitBiMonthly,
+		SubscriptionFrequencyUnitOndemand,
+		SubscriptionFrequencyUnitQuarter,
+		SubscriptionFrequencyUnitYear,
+		SubscriptionFrequencyUnitSemiAnnually,
+		SubscriptionFrequencyUnitDay,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *SubscriptionFrequencyUnit) IsExact() bool {
 	if e != nil {

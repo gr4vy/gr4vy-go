@@ -35,6 +35,36 @@ func (e ShippingCarrier) ToPointer() *ShippingCarrier {
 	return &e
 }
 
+// ShippingCarrierValues returns every known ShippingCarrier value in schema order.
+func ShippingCarrierValues() []ShippingCarrier {
+	return []ShippingCarrier{
+		ShippingCarrierAmazon,
+		ShippingCarrierBpost,
+		ShippingCarrierBrt,
+		ShippingCarrierCanadaPost,
+		ShippingCarrierCeskaPosta,
+		ShippingCarrierDhl,
+		ShippingCarrierDoordash,
+		ShippingCarrierDpd,
+		ShippingCarrierEvri,
+		ShippingCarrierFedex,
+		ShippingCarrierGls,
+		ShippingCarrierInpost,
+		ShippingCarrierJtExpress,
+		ShippingCarrierLandmarkGlobal,
+		ShippingCarrierLasership,
+		ShippingCarrierPacketa,
+		ShippingCarrierPpl,
+		ShippingCarrierPurolator,
+		ShippingCarrierRrDonnelley,
+		ShippingCarrierSda,
+		ShippingCarrierUps,
+		ShippingCarrierUsps,
+		ShippingCarrierVeho,
+		ShippingCarrierOther,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ShippingCarrier) IsExact() bool {
 	if e != nil {

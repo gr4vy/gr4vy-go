@@ -14,6 +14,15 @@ func (e GiftCardServiceProvider) ToPointer() *GiftCardServiceProvider {
 	return &e
 }
 
+// GiftCardServiceProviderValues returns every known GiftCardServiceProvider value in schema order.
+func GiftCardServiceProviderValues() []GiftCardServiceProvider {
+	return []GiftCardServiceProvider{
+		GiftCardServiceProviderMockGiftCard,
+		GiftCardServiceProviderQwikcilverGiftCard,
+		GiftCardServiceProviderValuelinkGiftCard,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *GiftCardServiceProvider) IsExact() bool {
 	if e != nil {

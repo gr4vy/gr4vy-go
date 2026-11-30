@@ -13,6 +13,14 @@ func (e ApprovalTarget) ToPointer() *ApprovalTarget {
 	return &e
 }
 
+// ApprovalTargetValues returns every known ApprovalTarget value in schema order.
+func ApprovalTargetValues() []ApprovalTarget {
+	return []ApprovalTarget{
+		ApprovalTargetNewWindow,
+		ApprovalTargetAny,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ApprovalTarget) IsExact() bool {
 	if e != nil {

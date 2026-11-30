@@ -15,6 +15,15 @@ func (e ThreeDSecureScenarioOutcomeResultTransactionStatus) ToPointer() *ThreeDS
 	return &e
 }
 
+// ThreeDSecureScenarioOutcomeResultTransactionStatusValues returns every known ThreeDSecureScenarioOutcomeResultTransactionStatus value in schema order.
+func ThreeDSecureScenarioOutcomeResultTransactionStatusValues() []ThreeDSecureScenarioOutcomeResultTransactionStatus {
+	return []ThreeDSecureScenarioOutcomeResultTransactionStatus{
+		ThreeDSecureScenarioOutcomeResultTransactionStatusY,
+		ThreeDSecureScenarioOutcomeResultTransactionStatusN,
+		ThreeDSecureScenarioOutcomeResultTransactionStatusTimeout,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *ThreeDSecureScenarioOutcomeResultTransactionStatus) IsExact() bool {
 	if e != nil {

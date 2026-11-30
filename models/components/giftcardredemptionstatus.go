@@ -15,6 +15,16 @@ func (e GiftCardRedemptionStatus) ToPointer() *GiftCardRedemptionStatus {
 	return &e
 }
 
+// GiftCardRedemptionStatusValues returns every known GiftCardRedemptionStatus value in schema order.
+func GiftCardRedemptionStatusValues() []GiftCardRedemptionStatus {
+	return []GiftCardRedemptionStatus{
+		GiftCardRedemptionStatusCreated,
+		GiftCardRedemptionStatusSucceeded,
+		GiftCardRedemptionStatusFailed,
+		GiftCardRedemptionStatusSkipped,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *GiftCardRedemptionStatus) IsExact() bool {
 	if e != nil {

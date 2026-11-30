@@ -32,6 +32,16 @@ const (
 func (e ListBuyerPaymentMethodsSortBy) ToPointer() *ListBuyerPaymentMethodsSortBy {
 	return &e
 }
+
+// ListBuyerPaymentMethodsSortByValues returns every known ListBuyerPaymentMethodsSortBy value in schema order.
+func ListBuyerPaymentMethodsSortByValues() []ListBuyerPaymentMethodsSortBy {
+	return []ListBuyerPaymentMethodsSortBy{
+		ListBuyerPaymentMethodsSortByLastUsedAt,
+		ListBuyerPaymentMethodsSortByUsageCount,
+		ListBuyerPaymentMethodsSortByCitLastUsedAt,
+		ListBuyerPaymentMethodsSortByCitUsageCount,
+	}
+}
 func (e *ListBuyerPaymentMethodsSortBy) UnmarshalJSON(data []byte) error {
 	var v string
 	if err := json.Unmarshal(data, &v); err != nil {
@@ -62,6 +72,14 @@ const (
 
 func (e ListBuyerPaymentMethodsOrderBy) ToPointer() *ListBuyerPaymentMethodsOrderBy {
 	return &e
+}
+
+// ListBuyerPaymentMethodsOrderByValues returns every known ListBuyerPaymentMethodsOrderBy value in schema order.
+func ListBuyerPaymentMethodsOrderByValues() []ListBuyerPaymentMethodsOrderBy {
+	return []ListBuyerPaymentMethodsOrderBy{
+		ListBuyerPaymentMethodsOrderByAsc,
+		ListBuyerPaymentMethodsOrderByDesc,
+	}
 }
 
 // IsExact returns true if the value matches a known enum value, false otherwise.

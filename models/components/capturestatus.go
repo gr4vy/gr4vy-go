@@ -16,6 +16,17 @@ func (e CaptureStatus) ToPointer() *CaptureStatus {
 	return &e
 }
 
+// CaptureStatusValues returns every known CaptureStatus value in schema order.
+func CaptureStatusValues() []CaptureStatus {
+	return []CaptureStatus{
+		CaptureStatusSucceeded,
+		CaptureStatusPending,
+		CaptureStatusDeclined,
+		CaptureStatusFailed,
+		CaptureStatusCanceled,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CaptureStatus) IsExact() bool {
 	if e != nil {

@@ -22,6 +22,18 @@ func (e CheckoutSessionWithURLPaymentMethodCreatePreferredScheme) ToPointer() *C
 	return &e
 }
 
+// CheckoutSessionWithURLPaymentMethodCreatePreferredSchemeValues returns every known CheckoutSessionWithURLPaymentMethodCreatePreferredScheme value in schema order.
+func CheckoutSessionWithURLPaymentMethodCreatePreferredSchemeValues() []CheckoutSessionWithURLPaymentMethodCreatePreferredScheme {
+	return []CheckoutSessionWithURLPaymentMethodCreatePreferredScheme{
+		CheckoutSessionWithURLPaymentMethodCreatePreferredSchemeBancontact,
+		CheckoutSessionWithURLPaymentMethodCreatePreferredSchemeCarteBancaire,
+		CheckoutSessionWithURLPaymentMethodCreatePreferredSchemeDankort,
+		CheckoutSessionWithURLPaymentMethodCreatePreferredSchemeMastercard,
+		CheckoutSessionWithURLPaymentMethodCreatePreferredSchemeVisa,
+		CheckoutSessionWithURLPaymentMethodCreatePreferredSchemeEftposAustralia,
+	}
+}
+
 // IsExact returns true if the value matches a known enum value, false otherwise.
 func (e *CheckoutSessionWithURLPaymentMethodCreatePreferredScheme) IsExact() bool {
 	if e != nil {
