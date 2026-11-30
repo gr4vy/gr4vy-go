@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: 287b5a97-80f3-4c24-a960-9e86d8d5e3db
 management:
-  docChecksum: 10e7f311142cd60c823b30824b125970
+  docChecksum: 785bd8518f3423efa5e801e4ea44cd3d
   docVersion: 1.0.0
   speakeasyVersion: 1.813.1
   generationVersion: 2.969.4
-  releaseVersion: 1.14.29
-  configChecksum: b811fa24ac737600f5d66bf6cf6473c5
+  releaseVersion: 1.14.30
+  configChecksum: 3d9972cd8421c8671d71ba5d78e8f80a
   repoURL: https://github.com/gr4vy/gr4vy-go.git
   installationURL: https://github.com/gr4vy/gr4vy-go
 persistentEdits:
-  generation_id: e37a8a45-2412-44a7-ba6d-db0c68e6a190
-  pristine_commit_hash: d2de2f4f5281117a5cbe57c08a1f519e5dda9cb2
-  pristine_tree_hash: b0399ca2bad501255911292d517e87b16bde0766
+  generation_id: 3d5269ee-56d4-4082-807d-4a004b832ce9
+  pristine_commit_hash: 085a1c7c55833e9c980cf517c5f0be86dab24c1d
+  pristine_tree_hash: 747406160bc4e30ae158fad461536ea218bc52ea
 features:
   go:
     additionalDependencies: 0.1.0
@@ -3059,8 +3059,8 @@ trackedFiles:
     pristine_git_object: 2a1d27df6c505895fea99dcdf32bff555c3e60bf
   gr4vy.go:
     id: 8c61535dff53
-    last_write_checksum: sha1:64bcc6857ec15b74b9c25376bc9f2800c4189aec
-    pristine_git_object: a3bd33e42745008e09ce63d8a59650fbd91a0719
+    last_write_checksum: sha1:a2947b637c04ce7618a245cbefe63c189370e464
+    pristine_git_object: 9c58981250fd67f64455bef686274e5ec095c737
   internal/config/sdkconfiguration.go:
     id: 33b8bfac5265
     last_write_checksum: sha1:49a61622a2ffe8cb3c0d6caa45441a496d9eb3fc
@@ -9495,7 +9495,6 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Go SDK Changes:\n* `Gr4vy.Transactions.Create()`: \n  *  `request.TransactionCreate.ConnectionOptions.DlocalUpi` **Changed** (Breaking ⚠️)\n* `Gr4vy.Transactions.Update()`: \n  *  `request.TransactionUpdate.ConnectionOptions.DlocalUpi` **Changed** (Breaking ⚠️)\n* `Gr4vy.PaymentLinks.Create()`: \n  *  `request.PaymentLinkCreate.ConnectionOptions.DlocalUpi` **Changed** (Breaking ⚠️)\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
