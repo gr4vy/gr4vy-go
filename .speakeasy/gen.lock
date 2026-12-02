@@ -5,14 +5,14 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.813.1
   generationVersion: 2.969.4
-  releaseVersion: 1.14.30
-  configChecksum: 3d9972cd8421c8671d71ba5d78e8f80a
+  releaseVersion: 1.14.31
+  configChecksum: 6ef533417a25a6e1de77eadd13a73b02
   repoURL: https://github.com/gr4vy/gr4vy-go.git
   installationURL: https://github.com/gr4vy/gr4vy-go
 persistentEdits:
-  generation_id: 3d5269ee-56d4-4082-807d-4a004b832ce9
-  pristine_commit_hash: 085a1c7c55833e9c980cf517c5f0be86dab24c1d
-  pristine_tree_hash: 747406160bc4e30ae158fad461536ea218bc52ea
+  generation_id: 2a7e8ed8-baef-495b-af5f-2b35ebd9fe56
+  pristine_commit_hash: 8d0d713fc87b7bcd5747cb4e2d77889f9e6280a5
+  pristine_tree_hash: e313951182b220e10d4de68a4ea366569a75ccc6
 features:
   go:
     additionalDependencies: 0.1.0
@@ -3059,8 +3059,8 @@ trackedFiles:
     pristine_git_object: 2a1d27df6c505895fea99dcdf32bff555c3e60bf
   gr4vy.go:
     id: 8c61535dff53
-    last_write_checksum: sha1:a2947b637c04ce7618a245cbefe63c189370e464
-    pristine_git_object: 9c58981250fd67f64455bef686274e5ec095c737
+    last_write_checksum: sha1:6021191286760c672f49c192d9608f45702c3bab
+    pristine_git_object: c2bda30e7a1f352be992ec81d2b503567f9f7d1b
   internal/config/sdkconfiguration.go:
     id: 33b8bfac5265
     last_write_checksum: sha1:49a61622a2ffe8cb3c0d6caa45441a496d9eb3fc

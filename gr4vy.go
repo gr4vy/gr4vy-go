@@ -175,10 +175,10 @@ func WithTimeout(timeout time.Duration) SDKOption {
 // New creates a new instance of the SDK with the provided options
 func New(opts ...SDKOption) *Gr4vy {
 	sdk := &Gr4vy{
-		SDKVersion: "1.14.30",
+		SDKVersion: "1.14.31",
 		sdkConfiguration: config.SDKConfiguration{
-			UserAgent:         "speakeasy-sdk/go 1.14.30 2.969.4 1.0.0 github.com/gr4vy/gr4vy-go",
-			SDKVersion:        "1.14.30",
+			UserAgent:         "speakeasy-sdk/go 1.14.31 2.969.4 1.0.0 github.com/gr4vy/gr4vy-go",
+			SDKVersion:        "1.14.31",
 			GenVersion:        "2.969.4",
 			OpenAPIDocVersion: "1.0.0",
 			Globals:           globals.Globals{},
