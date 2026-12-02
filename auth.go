@@ -66,6 +66,7 @@ const (
 	PaymentMethodDefinitionsWrite    JWTScope = "payment-method-definitions.write"
 	PaymentMethodsRead               JWTScope = "payment-methods.read"
 	PaymentMethodsWrite              JWTScope = "payment-methods.write"
+	PaymentMethodsDetokenizationRead JWTScope = "payment-methods.detokenization.read"
 	PaymentOptionsRead               JWTScope = "payment-options.read"
 	PaymentOptionsWrite              JWTScope = "payment-options.write"
 	PaymentServiceDefinitionsRead    JWTScope = "payment-service-definitions.read"
