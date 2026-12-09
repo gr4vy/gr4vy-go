@@ -21,7 +21,8 @@ import (
 )
 
 type MerchantAccounts struct {
-	ThreeDsConfiguration *ThreeDsConfiguration
+	ThreeDsConfiguration    *ThreeDsConfiguration
+	NetworkTokenEnrollments *NetworkTokenEnrollments
 
 	rootSDK          *Gr4vy
 	sdkConfiguration config.SDKConfiguration
@@ -30,10 +31,11 @@ type MerchantAccounts struct {
 
 func newMerchantAccounts(rootSDK *Gr4vy, sdkConfig config.SDKConfiguration, hooks *hooks.Hooks) *MerchantAccounts {
 	return &MerchantAccounts{
-		rootSDK:              rootSDK,
-		sdkConfiguration:     sdkConfig,
-		hooks:                hooks,
-		ThreeDsConfiguration: newThreeDsConfiguration(rootSDK, sdkConfig, hooks),
+		rootSDK:                 rootSDK,
+		sdkConfiguration:        sdkConfig,
+		hooks:                   hooks,
+		ThreeDsConfiguration:    newThreeDsConfiguration(rootSDK, sdkConfig, hooks),
+		NetworkTokenEnrollments: newNetworkTokenEnrollments(rootSDK, sdkConfig, hooks),
 	}
 }
 
