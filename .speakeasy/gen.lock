@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: 287b5a97-80f3-4c24-a960-9e86d8d5e3db
 management:
-  docChecksum: ef5f49edc4f5dfc5ddc857327fdaaa3f
+  docChecksum: 88e4b296e1cac5349afb3899a652f0ea
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.2
-  generationVersion: 2.970.2
-  releaseVersion: 1.14.33
-  configChecksum: dc40f313b523440fba7998a7a1630bf6
+  speakeasyVersion: 1.814.3
+  generationVersion: 2.973.1
+  releaseVersion: 1.14.34
+  configChecksum: 1a12f83f828f19cac45bf211dbafeb01
   repoURL: https://github.com/gr4vy/gr4vy-go.git
   installationURL: https://github.com/gr4vy/gr4vy-go
 persistentEdits:
-  generation_id: a11e4209-4dcd-4523-b357-ddf197fa4f0a
-  pristine_commit_hash: d53f7c3c67890ffe3c0aeee88594b0330e078844
-  pristine_tree_hash: eade72a496a7ef80a45042280259c12e8a87b00b
+  generation_id: c5326fe5-bce0-4c73-87b6-ca5fcac6b12d
+  pristine_commit_hash: 2fbe2d35a676e77f3fa7a6414b8acdee887b02be
+  pristine_tree_hash: 16b68c9d9b1dc9b17f246d26617d307e1dfc1a6e
 features:
   go:
     additionalDependencies: 0.1.0
@@ -3095,8 +3095,8 @@ trackedFiles:
     pristine_git_object: 2a1d27df6c505895fea99dcdf32bff555c3e60bf
   gr4vy.go:
     id: 8c61535dff53
-    last_write_checksum: sha1:d40930d6c735278c0b39c001bcd7191e4ae73831
-    pristine_git_object: 1552ec7dc9331a691e16fd10f8af09f7b23168cb
+    last_write_checksum: sha1:b6c5b7d4bf5e99aaf59eb0b9a87342137b75d0f9
+    pristine_git_object: f0a723750d48729c3e3c4da5c6a4e7f16d8619c8
   internal/config/sdkconfiguration.go:
     id: 33b8bfac5265
     last_write_checksum: sha1:49a61622a2ffe8cb3c0d6caa45441a496d9eb3fc
@@ -9630,9 +9630,6 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: |
-  ## Go SDK Changes:
-  * `Gr4vy.MerchantAccounts.NetworkTokenEnrollments.List()`: **Added**
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
