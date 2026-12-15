@@ -91,7 +91,7 @@ func TestTransactionCancelIsReached(t *testing.T) {
 	tx := harness.Authorize(t, m, 1299, "USD")
 
 	harness.Reaches(t, "transactions.cancel", func() error {
-		_, err := m.Client.Transactions.Cancel(ctx, tx.ID, nil)
+		_, err := m.Client.Transactions.Cancel(ctx, tx.ID, nil, nil)
 		return err
 	})
 }

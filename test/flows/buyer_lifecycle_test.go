@@ -31,7 +31,7 @@ func TestBuyerWithStoredMethodAndShipping(t *testing.T) {
 	// Store a card against the buyer.
 	card := harness.ApprovingCard()
 	card.BuyerID = &buyerID
-	method, err := m.Client.PaymentMethods.Create(ctx, operations.Body{
+	method, err := m.Client.PaymentMethods.Create(ctx, operations.CreatePaymentMethodBody{
 		CardPaymentMethodCreate: &card,
 	}, nil)
 	if err != nil {

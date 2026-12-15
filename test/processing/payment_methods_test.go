@@ -14,7 +14,7 @@ import (
 func storeCard(t *testing.T, m *harness.TestMerchant) string {
 	t.Helper()
 	card := harness.ApprovingCard()
-	created, err := m.Client.PaymentMethods.Create(context.Background(), operations.Body{
+	created, err := m.Client.PaymentMethods.Create(context.Background(), operations.CreatePaymentMethodBody{
 		CardPaymentMethodCreate: &card,
 	}, nil)
 	if err != nil {
@@ -99,7 +99,7 @@ func TestPaymentMethodCRUD(t *testing.T) {
 	ctx := context.Background()
 
 	card := harness.ApprovingCard()
-	created, err := m.Client.PaymentMethods.Create(ctx, operations.Body{
+	created, err := m.Client.PaymentMethods.Create(ctx, operations.CreatePaymentMethodBody{
 		CardPaymentMethodCreate: &card,
 	}, nil)
 	if err != nil {
@@ -131,7 +131,7 @@ func TestNetworkTokensListIsReached(t *testing.T) {
 	ctx := context.Background()
 
 	card := harness.ApprovingCard()
-	created, err := m.Client.PaymentMethods.Create(ctx, operations.Body{
+	created, err := m.Client.PaymentMethods.Create(ctx, operations.CreatePaymentMethodBody{
 		CardPaymentMethodCreate: &card,
 	}, nil)
 	if err != nil {

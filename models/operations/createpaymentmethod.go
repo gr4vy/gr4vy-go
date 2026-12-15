@@ -20,19 +20,19 @@ func (c *CreatePaymentMethodGlobals) GetMerchantAccountID() *string {
 	return c.MerchantAccountID
 }
 
-type BodyType string
+type CreatePaymentMethodBodyType string
 
 const (
-	BodyTypeCardPaymentMethodCreate            BodyType = "CardPaymentMethodCreate"
-	BodyTypeRedirectPaymentMethodCreate        BodyType = "RedirectPaymentMethodCreate"
-	BodyTypeCheckoutSessionPaymentMethodCreate BodyType = "CheckoutSessionPaymentMethodCreate"
-	BodyTypePlaidPaymentMethodCreate           BodyType = "PlaidPaymentMethodCreate"
-	BodyTypeACHBankPaymentMethodCreate         BodyType = "ACHBankPaymentMethodCreate"
-	BodyTypeBACSBankPaymentMethodCreate        BodyType = "BACSBankPaymentMethodCreate"
-	BodyTypeSEPABankPaymentMethodCreate        BodyType = "SEPABankPaymentMethodCreate"
+	CreatePaymentMethodBodyTypeCardPaymentMethodCreate            CreatePaymentMethodBodyType = "CardPaymentMethodCreate"
+	CreatePaymentMethodBodyTypeRedirectPaymentMethodCreate        CreatePaymentMethodBodyType = "RedirectPaymentMethodCreate"
+	CreatePaymentMethodBodyTypeCheckoutSessionPaymentMethodCreate CreatePaymentMethodBodyType = "CheckoutSessionPaymentMethodCreate"
+	CreatePaymentMethodBodyTypePlaidPaymentMethodCreate           CreatePaymentMethodBodyType = "PlaidPaymentMethodCreate"
+	CreatePaymentMethodBodyTypeACHBankPaymentMethodCreate         CreatePaymentMethodBodyType = "ACHBankPaymentMethodCreate"
+	CreatePaymentMethodBodyTypeBACSBankPaymentMethodCreate        CreatePaymentMethodBodyType = "BACSBankPaymentMethodCreate"
+	CreatePaymentMethodBodyTypeSEPABankPaymentMethodCreate        CreatePaymentMethodBodyType = "SEPABankPaymentMethodCreate"
 )
 
-type Body struct {
+type CreatePaymentMethodBody struct {
 	CardPaymentMethodCreate            *components.CardPaymentMethodCreate            `queryParam:"inline" union:"member"`
 	RedirectPaymentMethodCreate        *components.RedirectPaymentMethodCreate        `queryParam:"inline" union:"member"`
 	CheckoutSessionPaymentMethodCreate *components.CheckoutSessionPaymentMethodCreate `queryParam:"inline" union:"member"`
@@ -41,75 +41,75 @@ type Body struct {
 	BACSBankPaymentMethodCreate        *components.BACSBankPaymentMethodCreate        `queryParam:"inline" union:"member"`
 	SEPABankPaymentMethodCreate        *components.SEPABankPaymentMethodCreate        `queryParam:"inline" union:"member"`
 
-	Type BodyType
+	Type CreatePaymentMethodBodyType
 }
 
-func CreateBodyCardPaymentMethodCreate(cardPaymentMethodCreate components.CardPaymentMethodCreate) Body {
-	typ := BodyTypeCardPaymentMethodCreate
+func CreateCreatePaymentMethodBodyCardPaymentMethodCreate(cardPaymentMethodCreate components.CardPaymentMethodCreate) CreatePaymentMethodBody {
+	typ := CreatePaymentMethodBodyTypeCardPaymentMethodCreate
 
-	return Body{
+	return CreatePaymentMethodBody{
 		CardPaymentMethodCreate: &cardPaymentMethodCreate,
 		Type:                    typ,
 	}
 }
 
-func CreateBodyRedirectPaymentMethodCreate(redirectPaymentMethodCreate components.RedirectPaymentMethodCreate) Body {
-	typ := BodyTypeRedirectPaymentMethodCreate
+func CreateCreatePaymentMethodBodyRedirectPaymentMethodCreate(redirectPaymentMethodCreate components.RedirectPaymentMethodCreate) CreatePaymentMethodBody {
+	typ := CreatePaymentMethodBodyTypeRedirectPaymentMethodCreate
 
-	return Body{
+	return CreatePaymentMethodBody{
 		RedirectPaymentMethodCreate: &redirectPaymentMethodCreate,
 		Type:                        typ,
 	}
 }
 
-func CreateBodyCheckoutSessionPaymentMethodCreate(checkoutSessionPaymentMethodCreate components.CheckoutSessionPaymentMethodCreate) Body {
-	typ := BodyTypeCheckoutSessionPaymentMethodCreate
+func CreateCreatePaymentMethodBodyCheckoutSessionPaymentMethodCreate(checkoutSessionPaymentMethodCreate components.CheckoutSessionPaymentMethodCreate) CreatePaymentMethodBody {
+	typ := CreatePaymentMethodBodyTypeCheckoutSessionPaymentMethodCreate
 
-	return Body{
+	return CreatePaymentMethodBody{
 		CheckoutSessionPaymentMethodCreate: &checkoutSessionPaymentMethodCreate,
 		Type:                               typ,
 	}
 }
 
-func CreateBodyPlaidPaymentMethodCreate(plaidPaymentMethodCreate components.PlaidPaymentMethodCreate) Body {
-	typ := BodyTypePlaidPaymentMethodCreate
+func CreateCreatePaymentMethodBodyPlaidPaymentMethodCreate(plaidPaymentMethodCreate components.PlaidPaymentMethodCreate) CreatePaymentMethodBody {
+	typ := CreatePaymentMethodBodyTypePlaidPaymentMethodCreate
 
-	return Body{
+	return CreatePaymentMethodBody{
 		PlaidPaymentMethodCreate: &plaidPaymentMethodCreate,
 		Type:                     typ,
 	}
 }
 
-func CreateBodyACHBankPaymentMethodCreate(achBankPaymentMethodCreate components.ACHBankPaymentMethodCreate) Body {
-	typ := BodyTypeACHBankPaymentMethodCreate
+func CreateCreatePaymentMethodBodyACHBankPaymentMethodCreate(achBankPaymentMethodCreate components.ACHBankPaymentMethodCreate) CreatePaymentMethodBody {
+	typ := CreatePaymentMethodBodyTypeACHBankPaymentMethodCreate
 
-	return Body{
+	return CreatePaymentMethodBody{
 		ACHBankPaymentMethodCreate: &achBankPaymentMethodCreate,
 		Type:                       typ,
 	}
 }
 
-func CreateBodyBACSBankPaymentMethodCreate(bacsBankPaymentMethodCreate components.BACSBankPaymentMethodCreate) Body {
-	typ := BodyTypeBACSBankPaymentMethodCreate
+func CreateCreatePaymentMethodBodyBACSBankPaymentMethodCreate(bacsBankPaymentMethodCreate components.BACSBankPaymentMethodCreate) CreatePaymentMethodBody {
+	typ := CreatePaymentMethodBodyTypeBACSBankPaymentMethodCreate
 
-	return Body{
+	return CreatePaymentMethodBody{
 		BACSBankPaymentMethodCreate: &bacsBankPaymentMethodCreate,
 		Type:                        typ,
 	}
 }
 
-func CreateBodySEPABankPaymentMethodCreate(sepaBankPaymentMethodCreate components.SEPABankPaymentMethodCreate) Body {
-	typ := BodyTypeSEPABankPaymentMethodCreate
+func CreateCreatePaymentMethodBodySEPABankPaymentMethodCreate(sepaBankPaymentMethodCreate components.SEPABankPaymentMethodCreate) CreatePaymentMethodBody {
+	typ := CreatePaymentMethodBodyTypeSEPABankPaymentMethodCreate
 
-	return Body{
+	return CreatePaymentMethodBody{
 		SEPABankPaymentMethodCreate: &sepaBankPaymentMethodCreate,
 		Type:                        typ,
 	}
 }
 
-func (u *Body) UnmarshalJSON(data []byte) (err error) {
+func (u *CreatePaymentMethodBody) UnmarshalJSON(data []byte) (err error) {
 	previous := *u
-	*u = Body{}
+	*u = CreatePaymentMethodBody{}
 	defer func() {
 		if err != nil {
 			*u = previous
@@ -119,56 +119,56 @@ func (u *Body) UnmarshalJSON(data []byte) (err error) {
 	var redirectPaymentMethodCreate components.RedirectPaymentMethodCreate = components.RedirectPaymentMethodCreate{}
 	if err := utils.UnmarshalJSON(data, &redirectPaymentMethodCreate, "", true, nil); err == nil {
 		u.RedirectPaymentMethodCreate = &redirectPaymentMethodCreate
-		u.Type = BodyTypeRedirectPaymentMethodCreate
+		u.Type = CreatePaymentMethodBodyTypeRedirectPaymentMethodCreate
 		return nil
 	}
 
 	var achBankPaymentMethodCreate components.ACHBankPaymentMethodCreate = components.ACHBankPaymentMethodCreate{}
 	if err := utils.UnmarshalJSON(data, &achBankPaymentMethodCreate, "", true, nil); err == nil {
 		u.ACHBankPaymentMethodCreate = &achBankPaymentMethodCreate
-		u.Type = BodyTypeACHBankPaymentMethodCreate
+		u.Type = CreatePaymentMethodBodyTypeACHBankPaymentMethodCreate
 		return nil
 	}
 
 	var bacsBankPaymentMethodCreate components.BACSBankPaymentMethodCreate = components.BACSBankPaymentMethodCreate{}
 	if err := utils.UnmarshalJSON(data, &bacsBankPaymentMethodCreate, "", true, nil); err == nil {
 		u.BACSBankPaymentMethodCreate = &bacsBankPaymentMethodCreate
-		u.Type = BodyTypeBACSBankPaymentMethodCreate
+		u.Type = CreatePaymentMethodBodyTypeBACSBankPaymentMethodCreate
 		return nil
 	}
 
 	var cardPaymentMethodCreate components.CardPaymentMethodCreate = components.CardPaymentMethodCreate{}
 	if err := utils.UnmarshalJSON(data, &cardPaymentMethodCreate, "", true, nil); err == nil {
 		u.CardPaymentMethodCreate = &cardPaymentMethodCreate
-		u.Type = BodyTypeCardPaymentMethodCreate
+		u.Type = CreatePaymentMethodBodyTypeCardPaymentMethodCreate
 		return nil
 	}
 
 	var sepaBankPaymentMethodCreate components.SEPABankPaymentMethodCreate = components.SEPABankPaymentMethodCreate{}
 	if err := utils.UnmarshalJSON(data, &sepaBankPaymentMethodCreate, "", true, nil); err == nil {
 		u.SEPABankPaymentMethodCreate = &sepaBankPaymentMethodCreate
-		u.Type = BodyTypeSEPABankPaymentMethodCreate
+		u.Type = CreatePaymentMethodBodyTypeSEPABankPaymentMethodCreate
 		return nil
 	}
 
 	var checkoutSessionPaymentMethodCreate components.CheckoutSessionPaymentMethodCreate = components.CheckoutSessionPaymentMethodCreate{}
 	if err := utils.UnmarshalJSON(data, &checkoutSessionPaymentMethodCreate, "", true, nil); err == nil {
 		u.CheckoutSessionPaymentMethodCreate = &checkoutSessionPaymentMethodCreate
-		u.Type = BodyTypeCheckoutSessionPaymentMethodCreate
+		u.Type = CreatePaymentMethodBodyTypeCheckoutSessionPaymentMethodCreate
 		return nil
 	}
 
 	var plaidPaymentMethodCreate components.PlaidPaymentMethodCreate = components.PlaidPaymentMethodCreate{}
 	if err := utils.UnmarshalJSON(data, &plaidPaymentMethodCreate, "", true, nil); err == nil {
 		u.PlaidPaymentMethodCreate = &plaidPaymentMethodCreate
-		u.Type = BodyTypePlaidPaymentMethodCreate
+		u.Type = CreatePaymentMethodBodyTypePlaidPaymentMethodCreate
 		return nil
 	}
 
-	return fmt.Errorf("could not unmarshal `%s` into any supported union types for Body", string(data))
+	return fmt.Errorf("could not unmarshal `%s` into any supported union types for CreatePaymentMethodBody", string(data))
 }
 
-func (u Body) MarshalJSON() ([]byte, error) {
+func (u CreatePaymentMethodBody) MarshalJSON() ([]byte, error) {
 	if u.CardPaymentMethodCreate != nil {
 		return utils.MarshalJSON(u.CardPaymentMethodCreate, "", true)
 	}
@@ -197,13 +197,13 @@ func (u Body) MarshalJSON() ([]byte, error) {
 		return utils.MarshalJSON(u.SEPABankPaymentMethodCreate, "", true)
 	}
 
-	return nil, errors.New("could not marshal union type Body: all fields are null")
+	return nil, errors.New("could not marshal union type CreatePaymentMethodBody: all fields are null")
 }
 
 type CreatePaymentMethodRequest struct {
 	// The ID of the merchant account to use for this request.
-	MerchantAccountID *string `header:"style=simple,explode=false,name=x-gr4vy-merchant-account-id"`
-	RequestBody       Body    `request:"mediaType=application/json"`
+	MerchantAccountID *string                 `header:"style=simple,explode=false,name=x-gr4vy-merchant-account-id"`
+	RequestBody       CreatePaymentMethodBody `request:"mediaType=application/json"`
 }
 
 func (c *CreatePaymentMethodRequest) GetMerchantAccountID() *string {
@@ -213,9 +213,9 @@ func (c *CreatePaymentMethodRequest) GetMerchantAccountID() *string {
 	return c.MerchantAccountID
 }
 
-func (c *CreatePaymentMethodRequest) GetRequestBody() Body {
+func (c *CreatePaymentMethodRequest) GetRequestBody() CreatePaymentMethodBody {
 	if c == nil {
-		return Body{}
+		return CreatePaymentMethodBody{}
 	}
 	return c.RequestBody
 }

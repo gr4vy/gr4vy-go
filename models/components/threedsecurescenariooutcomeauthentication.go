@@ -12,6 +12,7 @@ const (
 	ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusR       ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus = "R"
 	ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusU       ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus = "U"
 	ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusC       ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus = "C"
+	ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusI       ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus = "I"
 	ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusTimeout ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus = "timeout"
 )
 
@@ -28,6 +29,7 @@ func ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusValues() []ThreeD
 		ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusR,
 		ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusU,
 		ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusC,
+		ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusI,
 		ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusTimeout,
 	}
 }
@@ -36,7 +38,7 @@ func ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusValues() []ThreeD
 func (e *ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus) IsExact() bool {
 	if e != nil {
 		switch *e {
-		case "Y", "N", "A", "R", "U", "C", "timeout":
+		case "Y", "N", "A", "R", "U", "C", "I", "timeout":
 			return true
 		}
 	}
