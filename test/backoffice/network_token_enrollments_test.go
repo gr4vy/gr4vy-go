@@ -9,32 +9,52 @@ import (
 	"github.com/gr4vy/gr4vy-go/test/harness"
 )
 
-// TestNetworkTokenEnrollmentsAreReached exercises the network token enrollment
-// endpoints. The feature is off in the sandbox, so they answer 403. Create sends
-// an http:// website, so the test never enrolls a merchant if it is turned on.
-func TestNetworkTokenEnrollmentsAreReached(t *testing.T) {
-	m := harness.Merchant(t)
+// TestNetworkTokenEnrollments enrolls a merchant of its own, because an
+// enrollment turns on network tokens for the whole merchant account. The sandbox
+// simulates the card scheme.
+func TestNetworkTokenEnrollments(t *testing.T) {
+	harness.Merchant(t) // skips without a signing key
+	m, err := harness.SetupMerchant()
+	if err != nil {
+		t.Fatalf("set up merchant: %v", err)
+	}
+	t.Cleanup(func() { harness.DeleteMerchantAccount(m.PrivateKey, m.MerchantAccountID) })
+
 	ctx := context.Background()
 	enrollments := m.Client.MerchantAccounts.NetworkTokenEnrollments
 
-	harness.Reaches(t, "network_token_enrollments.list", func() error {
-		_, err := enrollments.List(ctx, operations.ListNetworkTokenEnrollmentsRequest{
-			MerchantAccountID: m.MerchantAccountID,
-		})
-		return err
+	created, err := enrollments.Create(ctx, m.MerchantAccountID, operations.CreateCreateNetworkTokenEnrollmentBodyMastercard(
+		components.MastercardNetworkTokenEnrollmentCreate{
+			LegalName:   "E2E Merchant Ltd",
+			DisplayName: "E2E Merchant",
+			WebsiteURL:  "https://www.example.com",
+		},
+	))
+	if err != nil {
+		t.Fatalf("create network token enrollment: %v", err)
+	}
+	if created.Scheme != components.CardSchemeMastercard {
+		t.Errorf("scheme = %q, want mastercard", created.Scheme)
+	}
+	if created.Status != components.NetworkTokenEnrollmentStatusSucceeded {
+		t.Errorf("status = %q, want succeeded", created.Status)
+	}
+
+	list, err := enrollments.List(ctx, operations.ListNetworkTokenEnrollmentsRequest{
+		MerchantAccountID: m.MerchantAccountID,
 	})
-	harness.Reaches(t, "network_token_enrollments.create", func() error {
-		_, err := enrollments.Create(ctx, m.MerchantAccountID, operations.CreateCreateNetworkTokenEnrollmentBodyMastercard(
-			components.MastercardNetworkTokenEnrollmentCreate{
-				LegalName:   "E2E Merchant Ltd",
-				DisplayName: "E2E Merchant",
-				WebsiteURL:  "http://example.com",
-			},
-		))
-		return err
-	})
-	harness.Reaches(t, "network_token_enrollments.get", func() error {
-		_, err := enrollments.Get(ctx, m.MerchantAccountID, harness.MissingID)
-		return err
-	})
+	if err != nil {
+		t.Fatalf("list network token enrollments: %v", err)
+	}
+	if items := list.Result.Items; len(items) != 1 || items[0].ID != created.ID {
+		t.Errorf("list returned %d enrollments, want only %s", len(items), created.ID)
+	}
+
+	fetched, err := enrollments.Get(ctx, m.MerchantAccountID, created.ID)
+	if err != nil {
+		t.Fatalf("get network token enrollment: %v", err)
+	}
+	if fetched.ID != created.ID {
+		t.Errorf("id = %q, want %q", fetched.ID, created.ID)
+	}
 }
