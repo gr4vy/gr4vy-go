@@ -5,14 +5,14 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.814.4
   generationVersion: 2.973.3
-  releaseVersion: 1.14.35
-  configChecksum: 563ad44ea412a5693432909d1569ffb0
+  releaseVersion: 1.15.0
+  configChecksum: f2913d8e54664f187396a6f2dc8362a3
   repoURL: https://github.com/gr4vy/gr4vy-go.git
   installationURL: https://github.com/gr4vy/gr4vy-go
 persistentEdits:
-  generation_id: e0c190bd-ee2f-4587-9d77-eb3a64ef667d
-  pristine_commit_hash: 02e62d22f2291fc7b63e2bf6c2b0fe563c68335f
-  pristine_tree_hash: b6fdbded643cc70b7a55b6388338c890803da16b
+  generation_id: 175c27a9-3e23-4600-8668-0829aa136cb4
+  pristine_commit_hash: 5a197e93e6cef97d7d35002c2e53b59a0e784018
+  pristine_tree_hash: 74c65150c673d6a9ba2ebd20dc98726a18dfafa5
 features:
   go:
     additionalDependencies: 0.1.0
@@ -3123,8 +3123,8 @@ trackedFiles:
     pristine_git_object: 2a1d27df6c505895fea99dcdf32bff555c3e60bf
   gr4vy.go:
     id: 8c61535dff53
-    last_write_checksum: sha1:1732d3408910c5a4b9e346d966962a94131083c0
-    pristine_git_object: 883c1f873cc307e93ba5b5b23eaee9d32e368819
+    last_write_checksum: sha1:e2592a3c174f68a50972507dc2b956a8eb12a6cb
+    pristine_git_object: 0236b3da305db3218eb7cf1471ee2db747048b3b
   internal/config/sdkconfiguration.go:
     id: 33b8bfac5265
     last_write_checksum: sha1:49a61622a2ffe8cb3c0d6caa45441a496d9eb3fc
@@ -9716,6 +9716,16 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: |
+  ## Breaking changes:
+  * `operations.Body` is renamed to `operations.CreatePaymentMethodBody`. Update the name where you call `PaymentMethods.Create()`.
+  * `Transactions.Cancel()` takes a new `idempotencyKey` argument after `merchantAccountID`. Pass `nil` to keep the current behavior.
+
+  ## Go SDK Changes:
+  * `Gr4vy.MerchantAccounts.NetworkTokenEnrollments.Create()`: **Added**
+  * `Gr4vy.Transactions.Cancel()`: `request.IdempotencyKey` **Added**
+  * `TransactionConnectionOptions`: **Changed**
+  * `Gr4vy.ThreeDsScenarios`: `Outcome.Authentication.TransactionStatus.Enum(i)` **Added**
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
