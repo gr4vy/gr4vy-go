@@ -17,7 +17,7 @@ func TestAccountUpdaterJobIsReached(t *testing.T) {
 	ctx := context.Background()
 
 	card := harness.ApprovingCard()
-	method, err := m.Client.PaymentMethods.Create(ctx, operations.Body{
+	method, err := m.Client.PaymentMethods.Create(ctx, operations.CreatePaymentMethodBody{
 		CardPaymentMethodCreate: &card,
 	}, nil)
 	if err != nil {

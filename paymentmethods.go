@@ -554,7 +554,7 @@ func (s *PaymentMethods) List(ctx context.Context, request operations.ListPaymen
 
 // Create payment method
 // Store a new payment method.
-func (s *PaymentMethods) Create(ctx context.Context, requestBody operations.Body, merchantAccountID *string, opts ...operations.Option) (*components.PaymentMethod, error) {
+func (s *PaymentMethods) Create(ctx context.Context, requestBody operations.CreatePaymentMethodBody, merchantAccountID *string, opts ...operations.Option) (*components.PaymentMethod, error) {
 	request := operations.CreatePaymentMethodRequest{
 		MerchantAccountID: merchantAccountID,
 		RequestBody:       requestBody,

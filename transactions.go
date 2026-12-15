@@ -2894,10 +2894,11 @@ func (s *Transactions) Void(ctx context.Context, transactionID string, prefer []
 
 // Cancel transaction
 // Cancels a pending transaction. If the transaction was successfully authorized, or was already captured, the cancel will not be processed.
-func (s *Transactions) Cancel(ctx context.Context, transactionID string, merchantAccountID *string, opts ...operations.Option) (*components.TransactionCancel, error) {
+func (s *Transactions) Cancel(ctx context.Context, transactionID string, merchantAccountID *string, idempotencyKey *string, opts ...operations.Option) (*components.TransactionCancel, error) {
 	request := operations.CancelTransactionRequest{
 		TransactionID:     transactionID,
 		MerchantAccountID: merchantAccountID,
+		IdempotencyKey:    idempotencyKey,
 	}
 
 	globals := operations.CancelTransactionGlobals{

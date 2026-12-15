@@ -26,4 +26,5 @@ custom := components.ThreeDSecureScenarioOutcomeAuthenticationTransactionStatus(
 | `ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusR`       | R                                                                   |
 | `ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusU`       | U                                                                   |
 | `ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusC`       | C                                                                   |
+| `ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusI`       | I                                                                   |
 | `ThreeDSecureScenarioOutcomeAuthenticationTransactionStatusTimeout` | timeout                                                             |

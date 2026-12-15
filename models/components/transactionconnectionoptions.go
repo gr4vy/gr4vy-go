@@ -49,6 +49,12 @@ type TransactionConnectionOptions struct {
 	ChaseorbitalBank *ChaseBankOptions `json:"chaseorbital-bank,omitempty"`
 	// Custom options to be passed to the `chaseorbital-card` connector.
 	ChaseorbitalCard *ChaseOptions `json:"chaseorbital-card,omitempty"`
+	// Custom options to be passed to the `custom-custom_push` connector.
+	CustomCustomPush map[string]any `json:"custom-custom_push,omitempty"`
+	// Custom options to be passed to the `custom-custom_redirect` connector.
+	CustomCustomRedirect map[string]any `json:"custom-custom_redirect,omitempty"`
+	// Custom options to be passed to the `custom-custom_tokenize` connector.
+	CustomCustomTokenize map[string]any `json:"custom-custom_tokenize,omitempty"`
 	// Custom options to be passed to the `cybersource-anti-fraud` connector.
 	CybersourceAntiFraud *CybersourceAntiFraudOptions `json:"cybersource-anti-fraud,omitempty"`
 	// Custom options to be passed to the `cybersource-card` connector.
@@ -304,6 +310,27 @@ func (t *TransactionConnectionOptions) GetChaseorbitalCard() *ChaseOptions {
 		return nil
 	}
 	return t.ChaseorbitalCard
+}
+
+func (t *TransactionConnectionOptions) GetCustomCustomPush() map[string]any {
+	if t == nil {
+		return nil
+	}
+	return t.CustomCustomPush
+}
+
+func (t *TransactionConnectionOptions) GetCustomCustomRedirect() map[string]any {
+	if t == nil {
+		return nil
+	}
+	return t.CustomCustomRedirect
+}
+
+func (t *TransactionConnectionOptions) GetCustomCustomTokenize() map[string]any {
+	if t == nil {
+		return nil
+	}
+	return t.CustomCustomTokenize
 }
 
 func (t *TransactionConnectionOptions) GetCybersourceAntiFraud() *CybersourceAntiFraudOptions {

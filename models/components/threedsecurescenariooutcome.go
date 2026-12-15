@@ -6,7 +6,7 @@ type ThreeDSecureScenarioOutcome struct {
 	// The version of 3DS which will be simulated.
 	Version        *string                                   `json:"version,omitempty"`
 	Authentication ThreeDSecureScenarioOutcomeAuthentication `json:"authentication"`
-	// 3DS result value. Required if authentication status is "C".
+	// 3DS result value. Required if authentication status is "C", ignored otherwise.
 	Result *ThreeDSecureScenarioOutcomeResult `json:"result,omitempty"`
 }
 

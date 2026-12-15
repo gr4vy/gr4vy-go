@@ -18,6 +18,8 @@ type CancelTransactionRequest struct {
 	TransactionID string `pathParam:"style=simple,explode=false,name=transaction_id"`
 	// The ID of the merchant account to use for this request.
 	MerchantAccountID *string `header:"style=simple,explode=false,name=x-gr4vy-merchant-account-id"`
+	// A unique key that identifies this request. Providing this header will make this an idempotent request. We recommend using V4 UUIDs, or another random string with enough entropy to avoid collisions.
+	IdempotencyKey *string `header:"style=simple,explode=false,name=idempotency-key"`
 }
 
 func (c *CancelTransactionRequest) GetTransactionID() string {
@@ -32,4 +34,11 @@ func (c *CancelTransactionRequest) GetMerchantAccountID() *string {
 		return nil
 	}
 	return c.MerchantAccountID
+}
+
+func (c *CancelTransactionRequest) GetIdempotencyKey() *string {
+	if c == nil {
+		return nil
+	}
+	return c.IdempotencyKey
 }
