@@ -10,20 +10,19 @@ import (
 )
 
 // TestNetworkTokenEnrollmentsAreReached exercises the network token enrollment
-// endpoints. List is a 2xx and get hits a missing id. Create sends an http://
-// website, which the API rejects before it contacts the card scheme, so the test
-// never enrolls a merchant.
+// endpoints. The feature is off in the sandbox, so they answer 403. Create sends
+// an http:// website, so the test never enrolls a merchant if it is turned on.
 func TestNetworkTokenEnrollmentsAreReached(t *testing.T) {
 	m := harness.Merchant(t)
 	ctx := context.Background()
 	enrollments := m.Client.MerchantAccounts.NetworkTokenEnrollments
 
-	if _, err := enrollments.List(ctx, operations.ListNetworkTokenEnrollmentsRequest{
-		MerchantAccountID: m.MerchantAccountID,
-	}); err != nil {
-		t.Fatalf("list network token enrollments: %v", err)
-	}
-
+	harness.Reaches(t, "network_token_enrollments.list", func() error {
+		_, err := enrollments.List(ctx, operations.ListNetworkTokenEnrollmentsRequest{
+			MerchantAccountID: m.MerchantAccountID,
+		})
+		return err
+	})
 	harness.Reaches(t, "network_token_enrollments.create", func() error {
 		_, err := enrollments.Create(ctx, m.MerchantAccountID, operations.CreateCreateNetworkTokenEnrollmentBodyMastercard(
 			components.MastercardNetworkTokenEnrollmentCreate{
