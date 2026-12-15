@@ -2,6 +2,7 @@ package backoffice
 
 import (
 	"context"
+	"errors"
 	"testing"
 
 	"github.com/gr4vy/gr4vy-go/models/components"
@@ -13,8 +14,10 @@ import (
 // enrollment turns on network tokens for the whole merchant account. The sandbox
 // simulates the card scheme.
 func TestNetworkTokenEnrollments(t *testing.T) {
-	harness.Merchant(t) // skips without a signing key
 	m, err := harness.SetupMerchant()
+	if errors.Is(err, harness.ErrNoPrivateKey) {
+		t.Skipf("skipping live E2E: %v", err)
+	}
 	if err != nil {
 		t.Fatalf("set up merchant: %v", err)
 	}
