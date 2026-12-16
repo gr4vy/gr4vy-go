@@ -131,6 +131,8 @@ type TransactionConnectionOptions struct {
 	RyftCard *RyftCardOptions `json:"ryft-card,omitempty"`
 	// Custom options to be passed to the `stripe-affirm` connector.
 	StripeAffirm *StripeOptions `json:"stripe-affirm,omitempty"`
+	// Custom options to be passed to the `stripe-bancontact` connector.
+	StripeBancontact *StripeOptions `json:"stripe-bancontact,omitempty"`
 	// Custom options to be passed to the `stripe-card` connector.
 	StripeCard *StripeCardOptions `json:"stripe-card,omitempty"`
 	// Custom options to be passed to the `stripe-klarna` connector.
@@ -597,6 +599,13 @@ func (t *TransactionConnectionOptions) GetStripeAffirm() *StripeOptions {
 		return nil
 	}
 	return t.StripeAffirm
+}
+
+func (t *TransactionConnectionOptions) GetStripeBancontact() *StripeOptions {
+	if t == nil {
+		return nil
+	}
+	return t.StripeBancontact
 }
 
 func (t *TransactionConnectionOptions) GetStripeCard() *StripeCardOptions {
