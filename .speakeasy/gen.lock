@@ -5,14 +5,14 @@ management:
   docVersion: 1.0.0
   speakeasyVersion: 1.814.4
   generationVersion: 2.973.3
-  releaseVersion: 1.15.2
-  configChecksum: b098a35b8d60473c36d5574c2f69f101
+  releaseVersion: 1.15.3
+  configChecksum: 95605b899a928ca978a63dfb66dd520d
   repoURL: https://github.com/gr4vy/gr4vy-go.git
   installationURL: https://github.com/gr4vy/gr4vy-go
 persistentEdits:
-  generation_id: a6f87527-9cfd-415b-ab49-95e915146a5a
-  pristine_commit_hash: e58233498cbe402009282f7663cf01ba5e9ab875
-  pristine_tree_hash: 98c6a0eeea9fd24236bc75eb5849e504244c34e6
+  generation_id: 1f0350e3-7f6f-4a23-9133-1594fd71067f
+  pristine_commit_hash: 275edb4808e6878faf58176104bae4047b06b23e
+  pristine_tree_hash: f0377b044a3e8651f89d5b4ae6d47caf14085cf0
 features:
   go:
     additionalDependencies: 0.1.0
@@ -3123,8 +3123,8 @@ trackedFiles:
     pristine_git_object: 2a1d27df6c505895fea99dcdf32bff555c3e60bf
   gr4vy.go:
     id: 8c61535dff53
-    last_write_checksum: sha1:406025b33aa8987495d66bf7466fd22e4dd81975
-    pristine_git_object: 992ad84676c8dab984c072e309acfe799aed4807
+    last_write_checksum: sha1:0221fa2667cc938be511f8fad13b37e14ff8de46
+    pristine_git_object: 6bc173677833d513c067ad198687cf536ba01150
   internal/config/sdkconfiguration.go:
     id: 33b8bfac5265
     last_write_checksum: sha1:49a61622a2ffe8cb3c0d6caa45441a496d9eb3fc
@@ -9716,7 +9716,6 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Go SDK Changes:\n* `Gr4vy.Transactions.Create()`: \n  *  `request.TransactionCreate.ConnectionOptions.StripeBancontact` **Added**\n* `Gr4vy.Transactions.Update()`: \n  *  `request.TransactionUpdate.ConnectionOptions.StripeBancontact` **Added**\n* `Gr4vy.PaymentLinks.Create()`: \n  *  `request.PaymentLinkCreate.ConnectionOptions.StripeBancontact` **Added**\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json

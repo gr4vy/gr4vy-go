@@ -21,7 +21,7 @@ targets:
         sourceRevisionDigest: sha256:41a447a898e9ad91d31321acd402531af746bad99114a0275eb77dcea2394af1
         sourceBlobDigest: sha256:a14adbf633433f86acca796f52d624973403eba1c457c0e0c560a860d406a3f9
         codeSamplesNamespace: openapi-go-code-samples
-        codeSamplesRevisionDigest: sha256:ec602069f7798966aba8872299c07b90b5289627e3c5a7bfdd53cd2b35799027
+        codeSamplesRevisionDigest: sha256:9ac3e3caa8d7ca03e3b9a142d9391ed0dd43a441d93aade2a7812a1c371f71f1
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
