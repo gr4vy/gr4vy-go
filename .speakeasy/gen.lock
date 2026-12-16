@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: 287b5a97-80f3-4c24-a960-9e86d8d5e3db
 management:
-  docChecksum: 780cb6c5530215f5105d2a79e1697da2
+  docChecksum: 2a128b5101a3e4d8a2947f0d328e7581
   docVersion: 1.0.0
   speakeasyVersion: 1.814.4
   generationVersion: 2.973.3
-  releaseVersion: 1.15.1
-  configChecksum: 944747fdbd77cd442287a9a9363903ee
+  releaseVersion: 1.15.2
+  configChecksum: b098a35b8d60473c36d5574c2f69f101
   repoURL: https://github.com/gr4vy/gr4vy-go.git
   installationURL: https://github.com/gr4vy/gr4vy-go
 persistentEdits:
-  generation_id: d35d8a9d-e38e-4e71-ad42-5c585d3760b0
-  pristine_commit_hash: 2e1b034b617272e606040ce8d6a65051db781329
-  pristine_tree_hash: 3fa6f50afc532aac53a46476a2774ad43259e871
+  generation_id: a6f87527-9cfd-415b-ab49-95e915146a5a
+  pristine_commit_hash: e58233498cbe402009282f7663cf01ba5e9ab875
+  pristine_tree_hash: 98c6a0eeea9fd24236bc75eb5849e504244c34e6
 features:
   go:
     additionalDependencies: 0.1.0
@@ -1767,8 +1767,8 @@ trackedFiles:
     pristine_git_object: e2b2668c63aa5dfa474412355440587086860bfb
   docs/models/components/transactionconnectionoptions.md:
     id: a4843e535547
-    last_write_checksum: sha1:79bdf080d40228ec1387f55f222d13e42bc981bf
-    pristine_git_object: 8c9e3f648a274fe216d1a2f4d2a2576a5beb1c41
+    last_write_checksum: sha1:2e4b0ba154d7512e6d6ff62c5bdbd937bd1e62f6
+    pristine_git_object: 09a8712ff19faa4f0bed0f96b30fb449a58e5642
   docs/models/components/transactioncreate.md:
     id: 652e84478e51
     last_write_checksum: sha1:3c8ec318aaa9fe331976cfd3b9dec75d0796f9d8
@@ -3123,8 +3123,8 @@ trackedFiles:
     pristine_git_object: 2a1d27df6c505895fea99dcdf32bff555c3e60bf
   gr4vy.go:
     id: 8c61535dff53
-    last_write_checksum: sha1:d4ea218bec019684fe07d9f0ed7c41fb64b4f1f9
-    pristine_git_object: c9118916b20497eae40ece2bf02a6f5d9092181a
+    last_write_checksum: sha1:406025b33aa8987495d66bf7466fd22e4dd81975
+    pristine_git_object: 992ad84676c8dab984c072e309acfe799aed4807
   internal/config/sdkconfiguration.go:
     id: 33b8bfac5265
     last_write_checksum: sha1:49a61622a2ffe8cb3c0d6caa45441a496d9eb3fc
@@ -4639,8 +4639,8 @@ trackedFiles:
     pristine_git_object: 8e0dc84fd7ecaf1b1fc0bb8fe1dd06fbc27d7d81
   models/components/transactionconnectionoptions.go:
     id: 5ce01894f53d
-    last_write_checksum: sha1:cfcff39a279accac0f5d4ac1dae7216f14a5c11c
-    pristine_git_object: 9b7b4b0f280f247b9069e5753a8713224d4c026b
+    last_write_checksum: sha1:b7b067bfc8d7324c4f8e1024a072093052173a8d
+    pristine_git_object: b23cb11bce85658eb1792f05e80941abbc95dd0e
   models/components/transactioncreate.go:
     id: 2fed3feab426
     last_write_checksum: sha1:c9551b4543fc2d53c0e3534c88378dd01594242b
@@ -9716,7 +9716,7 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
-releaseNotes: "## Go SDK Changes:\n* `Gr4vy.MerchantAccounts.NetworkTokenEnrollments.Create()`: **Added**\n* `Gr4vy.Transactions.Create()`: \n  *  `request.TransactionCreate.ConnectionOptions` **Changed**\n* `Gr4vy.Transactions.Update()`: \n  *  `request.TransactionUpdate.ConnectionOptions` **Changed**\n* `Gr4vy.Transactions.Cancel()`:  `request.IdempotencyKey` **Added**\n* `Gr4vy.ThreeDsScenarios.Create()`: \n  *  `request.ThreeDSecureScenarioCreate.Outcome.Authentication.TransactionStatus.Enum(i)` **Added**\n  *  `response.Outcome.Authentication.TransactionStatus.Enum(i)` **Added**\n* `Gr4vy.ThreeDsScenarios.List()`:  `response.Items[].Outcome.Authentication.TransactionStatus.Enum(i)` **Added**\n* `Gr4vy.ThreeDsScenarios.Update()`: \n  *  `request.ThreeDSecureScenarioUpdate.Outcome.Authentication.TransactionStatus.Enum(i)` **Added**\n  *  `response.Outcome.Authentication.TransactionStatus.Enum(i)` **Added**\n* `Gr4vy.PaymentLinks.Create()`: \n  *  `request.PaymentLinkCreate.ConnectionOptions` **Changed**\n"
+releaseNotes: "## Go SDK Changes:\n* `Gr4vy.Transactions.Create()`: \n  *  `request.TransactionCreate.ConnectionOptions.StripeBancontact` **Added**\n* `Gr4vy.Transactions.Update()`: \n  *  `request.TransactionUpdate.ConnectionOptions.StripeBancontact` **Added**\n* `Gr4vy.PaymentLinks.Create()`: \n  *  `request.PaymentLinkCreate.ConnectionOptions.StripeBancontact` **Added**\n"
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json
