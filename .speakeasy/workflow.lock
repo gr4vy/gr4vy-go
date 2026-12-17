@@ -1,4 +1,4 @@
-speakeasyVersion: 1.814.4
+speakeasyVersion: 1.814.6
 sources:
     Gr4vy:
         sourceNamespace: gr-4-vy
@@ -9,8 +9,8 @@ sources:
             - 1.0.0
     openapi:
         sourceNamespace: openapi
-        sourceRevisionDigest: sha256:41a447a898e9ad91d31321acd402531af746bad99114a0275eb77dcea2394af1
-        sourceBlobDigest: sha256:a14adbf633433f86acca796f52d624973403eba1c457c0e0c560a860d406a3f9
+        sourceRevisionDigest: sha256:7268780c917ace07b52e509d29a33ea080433a7653c71a081a8788bb9e7dfb89
+        sourceBlobDigest: sha256:c70729676c14e88591810337e1cea1b3e7558a1501536d8b9a5aa4a66010d53a
         tags:
             - latest
             - 1.0.0
@@ -18,10 +18,10 @@ targets:
     go:
         source: openapi
         sourceNamespace: openapi
-        sourceRevisionDigest: sha256:41a447a898e9ad91d31321acd402531af746bad99114a0275eb77dcea2394af1
-        sourceBlobDigest: sha256:a14adbf633433f86acca796f52d624973403eba1c457c0e0c560a860d406a3f9
+        sourceRevisionDigest: sha256:7268780c917ace07b52e509d29a33ea080433a7653c71a081a8788bb9e7dfb89
+        sourceBlobDigest: sha256:c70729676c14e88591810337e1cea1b3e7558a1501536d8b9a5aa4a66010d53a
         codeSamplesNamespace: openapi-go-code-samples
-        codeSamplesRevisionDigest: sha256:9ac3e3caa8d7ca03e3b9a142d9391ed0dd43a441d93aade2a7812a1c371f71f1
+        codeSamplesRevisionDigest: sha256:90f21b9db6ba4e66da80b0453e45b87da54f0724b38394845728bf2eb1998638
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

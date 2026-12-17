@@ -1,18 +1,18 @@
 lockVersion: 2.0.0
 id: 287b5a97-80f3-4c24-a960-9e86d8d5e3db
 management:
-  docChecksum: 2a128b5101a3e4d8a2947f0d328e7581
+  docChecksum: b902a159020792feadaf12c14b280f4d
   docVersion: 1.0.0
-  speakeasyVersion: 1.814.4
-  generationVersion: 2.973.3
-  releaseVersion: 1.15.3
-  configChecksum: 95605b899a928ca978a63dfb66dd520d
+  speakeasyVersion: 1.814.6
+  generationVersion: 2.973.6
+  releaseVersion: 1.15.4
+  configChecksum: eff8e24919c6dbc7b5aa1718f9e367d3
   repoURL: https://github.com/gr4vy/gr4vy-go.git
   installationURL: https://github.com/gr4vy/gr4vy-go
 persistentEdits:
-  generation_id: 1f0350e3-7f6f-4a23-9133-1594fd71067f
-  pristine_commit_hash: 275edb4808e6878faf58176104bae4047b06b23e
-  pristine_tree_hash: f0377b044a3e8651f89d5b4ae6d47caf14085cf0
+  generation_id: 0da77b2a-3af3-43ec-991f-d3e6013187c1
+  pristine_commit_hash: bcf6814803fa3fb8cf3485964aac67a991e9dc39
+  pristine_tree_hash: f8da5bb41b4f0b18b6dc99e54c7460ff172fda4a
 features:
   go:
     additionalDependencies: 0.1.0
@@ -887,8 +887,8 @@ trackedFiles:
     pristine_git_object: 9129bdb19f8574ee7f57b472105d41496b705158
   docs/models/components/mastercardnetworktokenenrollmentcreate.md:
     id: 2f7a187db374
-    last_write_checksum: sha1:e7e511f2d8e80b044dac7da71d80f1e74287f9d7
-    pristine_git_object: 5eb34721abb058c7f6fc166d5f89ef12e5dabd98
+    last_write_checksum: sha1:509bd668e056d0c72759bd5ab5e05b12752dfc68
+    pristine_git_object: 05c6100da22ff4c3e6297fda6f241baa2cd4ed61
   docs/models/components/mattildatapioptions.md:
     id: 52f7c2825eec
     last_write_checksum: sha1:48f268114fbafc4df90760fdbe763d7ec762192f
@@ -1887,8 +1887,8 @@ trackedFiles:
     pristine_git_object: b57facdec0f2e23c8a57a21168d3ef8593c2db38
   docs/models/components/visanetworktokenenrollmentcreate.md:
     id: fe7d3994023c
-    last_write_checksum: sha1:c843cdc5a2b5dc6f5081daa43d1177768b16ed05
-    pristine_git_object: a77007edb5efc57451dc9f9742c9072cb712b0e7
+    last_write_checksum: sha1:aa6f359e83a151c587709aebcedfb8b45f779873
+    pristine_git_object: 21a304ffc649fcaeb27bf3cf1ddad8562771a32e
   docs/models/components/voidablefield.md:
     id: 97218cbe0103
     last_write_checksum: sha1:9d98a8ade112192306e4777b91e924177ca0aa1c
@@ -3123,8 +3123,8 @@ trackedFiles:
     pristine_git_object: 2a1d27df6c505895fea99dcdf32bff555c3e60bf
   gr4vy.go:
     id: 8c61535dff53
-    last_write_checksum: sha1:0221fa2667cc938be511f8fad13b37e14ff8de46
-    pristine_git_object: 6bc173677833d513c067ad198687cf536ba01150
+    last_write_checksum: sha1:f2f46a8d2da77713c9f8f346b4ad466bb4ae5448
+    pristine_git_object: e59a2eb0fbb8ae82eceb85292a0142531406e704
   internal/config/sdkconfiguration.go:
     id: 33b8bfac5265
     last_write_checksum: sha1:49a61622a2ffe8cb3c0d6caa45441a496d9eb3fc
@@ -3883,8 +3883,8 @@ trackedFiles:
     pristine_git_object: 5a207ecd5fc1c4e5db8323d2b8273a20486c8509
   models/components/mastercardnetworktokenenrollmentcreate.go:
     id: 0ce9441ba720
-    last_write_checksum: sha1:6d0a34fa5e03fcf0a799668995581a5ad7c5dfae
-    pristine_git_object: 13530aba3bb1b8c5ce96ed66e52dfe0c7198c993
+    last_write_checksum: sha1:dee6ddb15cb20acedee3973b32bba1f0471b80b2
+    pristine_git_object: 781d488791818fe95d881fcc1c0cede1b510787d
   models/components/mattildatapioptions.go:
     id: 2e3ddb9fdeac
     last_write_checksum: sha1:cbfae1aa6e31ea5ecb95cd557bcab55099c0812d
@@ -4743,8 +4743,8 @@ trackedFiles:
     pristine_git_object: c49e7b604d8f09c22408dc700455a75ef4b6bed9
   models/components/visanetworktokenenrollmentcreate.go:
     id: 6e09344c356a
-    last_write_checksum: sha1:285f6337718a10340f220c125203a88da7833fc9
-    pristine_git_object: 475a2cda182bcf4d7ef32199f89880d7f0e6fbea
+    last_write_checksum: sha1:756694728baa3246bff148432deac701a329c594
+    pristine_git_object: 810f368ca47e36a0a61a66077a7dc7137b673b96
   models/components/voidablefield.go:
     id: 921c7f4fc82c
     last_write_checksum: sha1:5e199722826d40907c843ce76d255f48214d1f0b
@@ -9686,7 +9686,7 @@ examples:
         path:
           merchant_account_id: "merchant-12345"
       requestBody:
-        application/json: {"scheme": "mastercard", "legal_name": "Example Brand Ltd", "display_name": "Example Brand", "website_url": "https://www.example.com"}
+        application/json: {"accept_existing_registration": false, "scheme": "mastercard", "legal_name": "Example Brand Ltd", "display_name": "Example Brand", "website_url": "https://www.example.com"}
       responses:
         "201":
           application/json: {"type": "network-token-enrollment", "id": "b0a3c3f2-6a8e-4d2e-9a43-1f6f3b1c2d10", "merchant_account_id": "merchant-12345", "scheme": "visa", "status": "processing", "app_id": "89e15184-ec62-4c54-9921-5c4817c17487", "accept_existing_registration": false, "created_at": "2013-07-16T19:23:00.000+00:00", "updated_at": "2013-07-16T19:23:00.000+00:00"}
@@ -9716,6 +9716,9 @@ examples:
           application/json: {"type": "error", "code": "gateway_timeout", "status": 504, "message": "Request could not be processed"}
 examplesVersion: 1.0.2
 generatedTests: {}
+releaseNotes: |
+  ## Go SDK Changes:
+  * `Gr4vy.MerchantAccounts.NetworkTokenEnrollments.Create()`:  `request.RequestBody` **Changed**
 generatedFiles:
   - .devcontainer/README.md
   - .devcontainer/devcontainer.json

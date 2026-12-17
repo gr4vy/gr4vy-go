@@ -7,6 +7,8 @@ import (
 )
 
 type MastercardNetworkTokenEnrollmentCreate struct {
+	// Accept a registration that already exists with the card scheme, whoever registered it, instead of failing with `already_registered`. For Visa, the enrollment then succeeds straight away; for Mastercard, the existing program is updated with the details sent.
+	AcceptExistingRegistration *bool `default:"false" json:"accept_existing_registration"`
 	// The card scheme to enroll the merchant account with.
 	//lint:ignore U1000 accessed via reflection for JSON marshaling
 	scheme string `const:"mastercard" json:"scheme"`
@@ -35,6 +37,13 @@ func (m *MastercardNetworkTokenEnrollmentCreate) UnmarshalJSON(data []byte) erro
 		return err
 	}
 	return nil
+}
+
+func (m *MastercardNetworkTokenEnrollmentCreate) GetAcceptExistingRegistration() *bool {
+	if m == nil {
+		return nil
+	}
+	return m.AcceptExistingRegistration
 }
 
 func (m *MastercardNetworkTokenEnrollmentCreate) GetScheme() string {
