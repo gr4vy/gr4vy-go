@@ -1,4 +1,4 @@
-speakeasyVersion: 1.814.6
+speakeasyVersion: 1.814.7
 sources:
     Gr4vy:
         sourceNamespace: gr-4-vy
@@ -21,7 +21,7 @@ targets:
         sourceRevisionDigest: sha256:7268780c917ace07b52e509d29a33ea080433a7653c71a081a8788bb9e7dfb89
         sourceBlobDigest: sha256:c70729676c14e88591810337e1cea1b3e7558a1501536d8b9a5aa4a66010d53a
         codeSamplesNamespace: openapi-go-code-samples
-        codeSamplesRevisionDigest: sha256:90f21b9db6ba4e66da80b0453e45b87da54f0724b38394845728bf2eb1998638
+        codeSamplesRevisionDigest: sha256:baf983eff3e72ee9eeb8fd35556495ca110efeed707f1c2f09b71e54e6d3cdc6
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
